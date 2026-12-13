@@ -1,0 +1,52 @@
+{
+  "patient_id": "P1017",
+  "patient_name": "Camille Laurent",
+  "dob": "1983-09-23",
+  "age": 42,
+  "sex": "F",
+  "gender": "Féminin",
+  "address": "24 Rue de la République, 69002 Lyon",
+  "admission_date": "2026-05-22",
+  "discharge_date": "2026-05-27",
+  "ward": "2A",
+  "bed_no": "10",
+  "service_line": "Médecine Générale",
+  "attending_physician": "Dr. Antoine Moreau, MD",
+  "consulting_doctors": ["Dr. Moreau (Médecine Générale)", "Dr. Dubois (Néphrologie)"],
+  "language": "fr",
+  "discharge_ok": true,
+  "discharge_diagnosis": [
+    "Pyélonéphrite aiguë (N10)"
+  ],
+  "allergies": [
+    "Aucune allergie connue"
+  ],
+  "medications": [
+    {
+      "sl_no": 1,
+      "name": "Ciprofloxacine",
+      "strength": "500 mg",
+      "dosage": "1 comprimé",
+      "frequency": "BID",
+      "route": "ORAL",
+      "period": "7 jours",
+      "remarks": "Cure complète",
+      "total_quantity": "14"
+    },
+    {
+      "sl_no": 2,
+      "name": "Paracétamol",
+      "strength": "500 mg",
+      "dosage": "1 comprimé",
+      "frequency": "q6h PRN",
+      "route": "ORAL",
+      "period": "5 jours",
+      "remarks": "Fièvre / douleur",
+      "total_quantity": "20"
+    }
+  ],
+  "abnormal_labs": [],
+  "follow_up_appointment": "Suivi médecin traitant le 2026-06-11 avec Dr. Moreau",
+  "discharge_instructions": "Terminer la cure d'antibiotiques. Boire abondamment. Retourner aux urgences en cas de fièvre élevée, douleur lombaire ou vomissements persistants.",
+  "raw_text": "CENTRE MÉDICAL RÉGIONAL ST. MARIAN\nRÉSUMÉ DE SORTIE\n\nLangue du dossier: Français\nDiagnostic: Pyélonéphrite aiguë (N10).\nLa patiente est sortie avec de la Ciprofloxacine et du Paracétamol. Un suivi avec le médecin traitant est prévu le 2026-06-11. La cure d'antibiotiques doit être terminée."
+}

@@ -1,0 +1,31 @@
+================================================================
+PINNACLE LAB NETWORK  —  LABORATORY REPORT
+================================================================
+
+Performing Lab:       Pinnacle Lab Network
+Accreditation:        CAP / CLIA #05D6620148
+Patient ID:           P1010
+Patient Name:         Olivia Brown
+Date of Birth:        1990-08-17
+Sex:                  Female
+Ordering Physician:   Dr. Henry Patel, MD
+Specimen Collected:   2026-05-22
+Reported:             2026-05-23
+Report Language:      English
+
+----------------------------------------------------------------
+LABORATORY RESULTS
+----------------------------------------------------------------
+Test             | Result | Units    | Reference Range | Flag
+Peak Flow        | 410    | L/min    | 380 - 500       | NORMAL
+Eosinophils      | 0.3    | x10^9/L  | 0.0 - 0.5       | NORMAL
+WBC              | 7.2    | x10^9/L  | 4.0 - 11.0      | NORMAL
+
+----------------------------------------------------------------
+ABNORMAL LAB FINDINGS
+----------------------------------------------------------------
+- (None — peak flow improved to baseline.)
+
+================================================================
+End of Laboratory Report — Pinnacle Lab Network
+================================================================

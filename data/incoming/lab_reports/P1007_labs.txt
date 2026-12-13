@@ -1,0 +1,33 @@
+================================================================
+DIAGNÓSTICOS SALUD INTEGRAL  —  INFORME DE LABORATORIO
+================================================================
+
+Laboratorio:          Diagnósticos Salud Integral
+Acreditación:         ISO 15189 / Reg. #ES-44980
+ID del Paciente:      P1007
+Nombre:               Maria Garcia
+Fecha de Nacimiento:  1962-04-11
+Sexo:                 Femenino
+Médico Solicitante:   Dr. Luis Hernandez, MD
+Muestra Tomada:       2026-05-23
+Informado:            2026-05-24
+Idioma del Informe:   Español
+
+----------------------------------------------------------------
+PANEL DE LABORATORIO
+----------------------------------------------------------------
+Prueba           | Resultado | Unidades | Rango de Referencia | Indicador
+BNP              | 845       | pg/mL    | < 100               | ALTO
+Potasio          | 3.2       | mmol/L   | 3.5 - 5.1           | BAJO
+Sodio            | 138       | mmol/L   | 135 - 145           | NORMAL
+Creatinina       | 1.1       | mg/dL    | 0.7 - 1.3           | NORMAL
+
+----------------------------------------------------------------
+RESULTADOS DE LABORATORIO ANORMALES
+----------------------------------------------------------------
+- BNP 845 pg/mL — Acción: pendiente, sin plan documentado.
+- Potasio 3.2 mmol/L — Acción: suplemento oral 20 mEq/día.
+
+================================================================
+Fin del Informe de Laboratorio — Diagnósticos Salud Integral
+================================================================

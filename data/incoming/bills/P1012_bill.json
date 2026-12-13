@@ -1,0 +1,51 @@
+{
+  "bill_id": "INV-2026-1012",
+  "patient_id": "P1012",
+  "patient_name": "David Chen",
+  "currency": "USD",
+  "issue_date": "2026-05-24",
+  "due_date": "2026-06-23",
+  "line_items": [
+    {
+      "item_code": "ROOM-WARD-001",
+      "description": "Ward bed (4 nights)",
+      "qty": 4,
+      "unit_price": 350.0,
+      "total": 1400.0
+    },
+    {
+      "item_code": "PHARM-NITRO",
+      "description": "Nitrofurantoin 100 mg, 10 caps",
+      "qty": 10,
+      "unit_price": 1.5,
+      "total": 15.0
+    },
+    {
+      "item_code": "PHARM-ACETA",
+      "description": "Acetaminophen 500 mg, 20 tabs",
+      "qty": 20,
+      "unit_price": 0.2,
+      "total": 4.0
+    },
+    {
+      "item_code": "LAB-UA",
+      "description": "Urinalysis panel",
+      "qty": 1,
+      "unit_price": 55.0,
+      "total": 55.0
+    },
+    {
+      "item_code": "PROF-MD",
+      "description": "Attending physician fee",
+      "qty": 1,
+      "unit_price": 600.0,
+      "total": 600.0
+    }
+  ],
+  "subtotal": 2074.0,
+  "tax": 165.92,
+  "total_amount": 2239.92,
+  "payment_status": "PAID",
+  "payment_method": "Insurance + Co-pay",
+  "vendor_name": "St. Marian Regional Medical Center"
+}

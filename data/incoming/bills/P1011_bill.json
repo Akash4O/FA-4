@@ -1,0 +1,140 @@
+{
+  "bill_id": "INV-2026-1011",
+  "patient_id": "P1011",
+  "patient_name": "Sophia Martinez",
+  "currency": "USD",
+  "issue_date": "2026-05-24",
+  "due_date": "2026-06-23",
+  "line_items": [
+    {
+      "item_code": "ROOM-WARD-001",
+      "description": "Ward bed (3 nights)",
+      "qty": 3,
+      "unit_price": 350.0,
+      "total": 1050.0
+    },
+    {
+      "item_code": "PHARM-AMOX",
+      "description": "Amoxicillin 875 mg, 14 tabs",
+      "qty": 14,
+      "unit_price": 0.55,
+      "total": 7.7
+    },
+    {
+      "item_code": "PHARM-AZITH",
+      "description": "Azithromycin 500 mg, 5 tabs",
+      "qty": 5,
+      "unit_price": 1.4,
+      "total": 7.0
+    },
+    {
+      "item_code": "PHARM-APAP",
+      "description": "Acetaminophen 500 mg, 24 tabs",
+      "qty": 24,
+      "unit_price": 0.1,
+      "total": 2.4
+    },
+    {
+      "item_code": "LAB-WBC-CRP",
+      "description": "WBC + CRP panel",
+      "qty": 1,
+      "unit_price": 80.0,
+      "total": 80.0
+    },
+    {
+      "item_code": "RAD-CXR",
+      "description": "Chest X-Ray, 2 views",
+      "qty": 1,
+      "unit_price": 220.0,
+      "total": 220.0
+    },
+    {
+      "item_code": "PROF-MD",
+      "description": "Attending physician fee",
+      "qty": 1,
+      "unit_price": 600.0,
+      "total": 600.0
+    }
+  ],
+  "subtotal": 1967.1,
+  "tax": 157.37,
+  "total_amount": 2124.47,
+  "payment_status": "PAID",
+  "payment_method": "Insurance + Co-pay",
+  "vendor_name": "St. Marian Regional Medical Center",
+  "notes": "Co-pay collected at discharge. Receipt #PMT-2026-1011 attached.",
+  "language": "en",
+  "bill_title": "Hospital Bill — Statement of Charges",
+  "labels": {
+    "bill_id": "Bill ID",
+    "patient_id": "Patient ID",
+    "patient_name": "Patient Name",
+    "issue_date": "Issue Date",
+    "due_date": "Due Date",
+    "currency": "Currency",
+    "item_code": "Code",
+    "description": "Description",
+    "qty": "Qty",
+    "unit_price": "Unit Price",
+    "total": "Total",
+    "subtotal": "Subtotal",
+    "tax": "Tax",
+    "total_due": "TOTAL DUE",
+    "payment_status": "Payment Status",
+    "payment_method": "Payment Method",
+    "notes": "Notes"
+  },
+  "payment_status_label": "PAID",
+  "footer": "Thank you for your payment. This receipt confirms the above charges have been settled in full. Retain this document for your records.",
+  "line_items_en": [
+    {
+      "item_code": "ROOM-WARD-001",
+      "description": "Ward bed (3 nights)",
+      "qty": 3,
+      "unit_price": 350.0,
+      "total": 1050.0
+    },
+    {
+      "item_code": "PHARM-AMOX",
+      "description": "Amoxicillin 875 mg, 14 tabs",
+      "qty": 14,
+      "unit_price": 0.55,
+      "total": 7.7
+    },
+    {
+      "item_code": "PHARM-AZITH",
+      "description": "Azithromycin 500 mg, 5 tabs",
+      "qty": 5,
+      "unit_price": 1.4,
+      "total": 7.0
+    },
+    {
+      "item_code": "PHARM-APAP",
+      "description": "Acetaminophen 500 mg, 24 tabs",
+      "qty": 24,
+      "unit_price": 0.1,
+      "total": 2.4
+    },
+    {
+      "item_code": "LAB-WBC-CRP",
+      "description": "WBC + CRP panel",
+      "qty": 1,
+      "unit_price": 80.0,
+      "total": 80.0
+    },
+    {
+      "item_code": "RAD-CXR",
+      "description": "Chest X-Ray, 2 views",
+      "qty": 1,
+      "unit_price": 220.0,
+      "total": 220.0
+    },
+    {
+      "item_code": "PROF-MD",
+      "description": "Attending physician fee",
+      "qty": 1,
+      "unit_price": 600.0,
+      "total": 600.0
+    }
+  ]
+}

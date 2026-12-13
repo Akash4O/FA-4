@@ -1,0 +1,112 @@
+{
+  "bill_id": "BILL-2026-1015",
+  "issue_date": "2026-05-27",
+  "due_date": "2026-06-26",
+  "currency": "USD",
+  "payment_status": "PAID",
+  "payment_method": "बीमा",
+  "notes": null,
+  "line_items": [
+    {
+      "item_code": "ROOM-WARD",
+      "description": "सामान्य वार्ड बिस्तर (3 रातें)",
+      "qty": 3,
+      "unit_price": 350.0,
+      "total": 1050.0
+    },
+    {
+      "item_code": "PHARM-AZITH",
+      "description": "Azithromycin 500 mg, 5 गोलियाँ",
+      "qty": 5,
+      "unit_price": 1.4,
+      "total": 7.0
+    },
+    {
+      "item_code": "PHARM-PARA",
+      "description": "Paracetamol 500 mg, 15 गोलियाँ",
+      "qty": 15,
+      "unit_price": 0.15,
+      "total": 2.25
+    },
+    {
+      "item_code": "LAB-WIDAL",
+      "description": "विडाल परीक्षण + रक्त संवर्धन",
+      "qty": 1,
+      "unit_price": 320.0,
+      "total": 320.0
+    },
+    {
+      "item_code": "PROF-MD",
+      "description": "उपस्थित चिकित्सक शुल्क",
+      "qty": 1,
+      "unit_price": 600.0,
+      "total": 600.0
+    }
+  ],
+  "patient_id": "P1015",
+  "patient_name": "Ananya Sharma",
+  "subtotal": 1979.25,
+  "tax": 158.34,
+  "total_amount": 2137.59,
+  "language": "hi",
+  "bill_title": "अस्पताल बिल — शुल्क विवरण",
+  "vendor_name": "सेंट मारियन रीजनल मेडिकल सेंटर",
+  "labels": {
+    "bill_id": "बिल आईडी",
+    "patient_id": "रोगी आईडी",
+    "patient_name": "रोगी का नाम",
+    "issue_date": "जारी करने की तिथि",
+    "due_date": "देय तिथि",
+    "currency": "मुद्रा",
+    "item_code": "कोड",
+    "description": "विवरण",
+    "qty": "मात्रा",
+    "unit_price": "इकाई मूल्य",
+    "total": "कुल",
+    "subtotal": "उप-योग",
+    "tax": "कर",
+    "total_due": "कुल देय",
+    "payment_status": "भुगतान स्थिति",
+    "payment_method": "भुगतान विधि",
+    "notes": "टिप्पणियाँ"
+  },
+  "payment_status_label": "भुगतान किया",
+  "footer": "आपके भुगतान के लिए धन्यवाद। यह रसीद पुष्टि करती है कि उपरोक्त शुल्क पूर्ण रूप से निपटाए गए हैं। अपने रिकॉर्ड के लिए इस दस्तावेज़ को रखें।",
+  "line_items_en": [
+    {
+      "item_code": "ROOM-WARD",
+      "description": "Ward bed (3 nights)",
+      "qty": 3,
+      "unit_price": 350.0,
+      "total": 1050.0
+    },
+    {
+      "item_code": "PHARM-AZITH",
+      "description": "Azithromycin 500 mg, 5 tabs",
+      "qty": 5,
+      "unit_price": 1.4,
+      "total": 7.0
+    },
+    {
+      "item_code": "PHARM-PARA",
+      "description": "Paracetamol 500 mg, 15 tabs",
+      "qty": 15,
+      "unit_price": 0.15,
+      "total": 2.25
+    },
+    {
+      "item_code": "LAB-WIDAL",
+      "description": "Widal test + blood culture",
+      "qty": 1,
+      "unit_price": 320.0,
+      "total": 320.0
+    },
+    {
+      "item_code": "PROF-MD",
+      "description": "Attending physician fee",
+      "qty": 1,
+      "unit_price": 600.0,
+      "total": 600.0
+    }
+  ]
+}

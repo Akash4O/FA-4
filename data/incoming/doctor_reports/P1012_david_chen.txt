@@ -1,0 +1,53 @@
+================================================================
+ST. MARIAN REGIONAL MEDICAL CENTER  —  DISCHARGE SUMMARY
+================================================================
+
+Patient ID:           P1012
+Patient Name:         David Chen
+Date of Birth:        1992-06-03
+Sex:                  Male
+Gender:               Male
+Age:                  33
+Address:              311 Oakridge Avenue, Springfield, IL 62702
+Admission Date:       2026-05-20
+Discharge Date:       2026-05-24
+Ward:                 2A
+Bed No.:              3
+Service Line:         General Medicine
+Attending Physician:  Dr. Nina Okonkwo, MD
+Consulting Doctors:   Dr. Okonkwo (Primary Care); Dr. Ramos (Urology)
+Language of Record:   English
+Discharge OK:         YES
+
+----------------------------------------------------------------
+DISCHARGE DIAGNOSIS
+----------------------------------------------------------------
+1. Uncomplicated Urinary Tract Infection (UTI) — ICD-10: N39.0
+
+----------------------------------------------------------------
+ALLERGIES
+----------------------------------------------------------------
+- No known drug allergies (NKDA)
+
+----------------------------------------------------------------
+DISCHARGE PRESCRIPTIONS
+----------------------------------------------------------------
+Sl.No | Medicine Name | Strength | Dosage | Frequency | Route | Period | Remarks | Total Qty
+1 | Nitrofurantoin | 100 mg | 1 capsule | BID | ORAL | 5 days | Take with food | 10
+2 | Acetaminophen | 500 mg | 1 tablet | q6h PRN | ORAL | 5 days | PRN discomfort | 20
+
+----------------------------------------------------------------
+FOLLOW-UP APPOINTMENT
+----------------------------------------------------------------
+- Primary care with Dr. Okonkwo on 2026-06-07.
+
+----------------------------------------------------------------
+DISCHARGE INSTRUCTIONS
+----------------------------------------------------------------
+- Increase oral fluids; complete full antibiotic course.
+- Return to ED for fever > 101 F, flank pain, or vomiting.
+- Pharmacist counseling completed for all medications.
+
+================================================================
+End of Document — generated 2026-05-24 09:15 IST
+================================================================

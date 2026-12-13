@@ -1,0 +1,125 @@
+{
+  "bill_id": "INV-2026-1009",
+  "patient_id": "P1009",
+  "patient_name": "Amir Khan",
+  "currency": "USD",
+  "issue_date": "2026-05-23",
+  "due_date": "2026-06-22",
+  "line_items": [
+    {
+      "item_code": "ROOM-WARD-001",
+      "description": "सामान्य वार्ड बिस्तर (6 रातें)",
+      "qty": 6,
+      "unit_price": 350.0,
+      "total": 2100.0
+    },
+    {
+      "item_code": "RESP-OXYGEN",
+      "description": "ऑक्सीजन थेरेपी + कंसन्ट्रेटर",
+      "qty": 1,
+      "unit_price": 450.0,
+      "total": 450.0
+    },
+    {
+      "item_code": "PHARM-TIOTROPIUM",
+      "description": "Tiotropium 18 mcg इनहेलर",
+      "qty": 1,
+      "unit_price": 380.0,
+      "total": 380.0
+    },
+    {
+      "item_code": "PHARM-PRED",
+      "description": "Prednisone 40 mg, 5 गोलियाँ",
+      "qty": 5,
+      "unit_price": 0.4,
+      "total": 2.0
+    },
+    {
+      "item_code": "LAB-ABG",
+      "description": "धमनी रक्त गैस",
+      "qty": 2,
+      "unit_price": 150.0,
+      "total": 300.0
+    },
+    {
+      "item_code": "PROF-PULM",
+      "description": "फेफड़ा विशेषज्ञ शुल्क",
+      "qty": 1,
+      "unit_price": 1100.0,
+      "total": 1100.0
+    }
+  ],
+  "subtotal": 4332.0,
+  "tax": 346.56,
+  "total_amount": 4678.56,
+  "payment_status": "PAID",
+  "payment_method": "बीमा + रोगी",
+  "vendor_name": "सेंट मारियन रीजनल मेडिकल सेंटर",
+  "language": "hi",
+  "bill_title": "अस्पताल बिल — शुल्क विवरण",
+  "labels": {
+    "bill_id": "बिल आईडी",
+    "patient_id": "रोगी आईडी",
+    "patient_name": "रोगी का नाम",
+    "issue_date": "जारी करने की तिथि",
+    "due_date": "देय तिथि",
+    "currency": "मुद्रा",
+    "item_code": "कोड",
+    "description": "विवरण",
+    "qty": "मात्रा",
+    "unit_price": "इकाई मूल्य",
+    "total": "कुल",
+    "subtotal": "उप-योग",
+    "tax": "कर",
+    "total_due": "कुल देय",
+    "payment_status": "भुगतान स्थिति",
+    "payment_method": "भुगतान विधि",
+    "notes": "टिप्पणियाँ"
+  },
+  "payment_status_label": "भुगतान किया",
+  "footer": "आपके भुगतान के लिए धन्यवाद। यह रसीद पुष्टि करती है कि उपरोक्त शुल्क पूर्ण रूप से निपटाए गए हैं। अपने रिकॉर्ड के लिए इस दस्तावेज़ को रखें।",
+  "line_items_en": [
+    {
+      "item_code": "ROOM-WARD-001",
+      "description": "Ward bed (6 nights)",
+      "qty": 6,
+      "unit_price": 350.0,
+      "total": 2100.0
+    },
+    {
+      "item_code": "RESP-OXYGEN",
+      "description": "Oxygen therapy + concentrator",
+      "qty": 1,
+      "unit_price": 450.0,
+      "total": 450.0
+    },
+    {
+      "item_code": "PHARM-TIOTROPIUM",
+      "description": "Tiotropium 18 mcg inhaler",
+      "qty": 1,
+      "unit_price": 380.0,
+      "total": 380.0
+    },
+    {
+      "item_code": "PHARM-PRED",
+      "description": "Prednisone 40 mg, 5 tabs",
+      "qty": 5,
+      "unit_price": 0.4,
+      "total": 2.0
+    },
+    {
+      "item_code": "LAB-ABG",
+      "description": "Arterial blood gas",
+      "qty": 2,
+      "unit_price": 150.0,
+      "total": 300.0
+    },
+    {
+      "item_code": "PROF-PULM",
+      "description": "Pulmonologist fee",
+      "qty": 1,
+      "unit_price": 1100.0,
+      "total": 1100.0
+    }
+  ]
+}

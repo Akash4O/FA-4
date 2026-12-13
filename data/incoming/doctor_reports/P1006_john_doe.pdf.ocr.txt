@@ -1,0 +1,46 @@
+ST. MARIAN REGIONAL MEDICAL CENTER
+Patient ID: P1006
+Patient Name: John Doe
+DOB: 1973-10-04    Sex: M
+Gender: Male
+Age: 52
+Address: 9 Riverside Terrace, Springfield, IL 62704
+Admission Date: 2026-05-18
+Discharge Date: 2026-05-22
+Ward: 3A
+Bed No.: 22
+Service Line: Gastroenterology
+Attending Physician: Dr. Mira Sato, MD
+Consulting Doctors: Dr. Sato (Gastroenterology); Dr. Levin (Primary Care)
+Language of Record: English
+Discharge OK: YES
+
+----------------------------------------------------------------
+DISCHARGE DIAGNOSIS
+
+----------------------------------------------------------------
+ALLERGIES
+----------------------------------------------------------------
+No known drug allergies (NKDA)
+
+----------------------------------------------------------------
+DISCHARGE PRESCRIPTIONS
+----------------------------------------------------------------
+Sl.No | Medicine Name | Strength | Dosage | Frequency | Route | Period | Remarks | Total Qty
+1 | Pantoprazole | 40 mg | 1 tablet | QD | ORAL | 30 days | Before breakfast | 30
+2 | Ferrous sulfate | 325 mg | 1 tablet | QD | ORAL | 30 days | With vitamin C | 30
+----------------------------------------------------------------
+Sl.No | Medicine Name | Strength | Dosage | Frequency | Route | Period | Remarks | Total Qty
+1 | Pantoprazole | 40 mg | 1 tablet | QD | ORAL | 30 days | Before breakfast | 30
+2 | Ferrous sulfate | 325 mg | 1 tablet | QD | ORAL | 30 days | With vitamin C | 30
+
+
+----------------------------------------------------------------
+FOLLOW-UP APPOINTMENT
+----------------------------------------------------------------
+GI clinic with Dr. Sato on 2026-06-12.
+
+----------------------------------------------------------------
+DISCHARGE INSTRUCTIONS
+----------------------------------------------------------------
+Resume regular diet. Return to ED for melena or severe pain.

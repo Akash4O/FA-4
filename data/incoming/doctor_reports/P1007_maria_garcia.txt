@@ -1,0 +1,67 @@
+================================================================
+CENTRO MEDICO REGIONAL ST. MARIAN  —  RESUMEN DE ALTA
+================================================================
+
+ID del Paciente:      P1007
+Nombre:               Maria Garcia
+Fecha de Nacimiento:  1962-04-11
+Sexo:                 Femenino
+Género:               Femenino
+Edad:                 63
+Dirección:            Calle Luna 17, Springfield, IL 62701
+Fecha de Ingreso:     2026-05-19
+Fecha de Alta:        2026-05-24
+Sala:                 CCU
+Cama:                 6
+Línea de Servicio:    Cardiología
+Médico Tratante:      Dr. Luis Hernandez, MD
+Médicos Consultores:  Dr. Hernandez (Cardiología); Dra. Soto (Medicina General)
+Idioma del Registro:  Español
+Alta Aprobada:        SÍ
+
+----------------------------------------------------------------
+DIAGNÓSTICO DE ALTA
+
+1. Insuficiencia Cardíaca Congestiva — CIE-10: I50.9
+
+----------------------------------------------------------------
+ALERGIAS
+----------------------------------------------------------------
+- Sin alergias conocidas (NKDA)
+
+----------------------------------------------------------------
+RECETAS DE ALTA
+----------------------------------------------------------------
+Sl.No | Nombre Medicamento | Concentración | Dosis | Frecuencia | Vía | Periodo | Observaciones | Cantidad
+1 | Furosemida | 40 mg | 1 tableta | QD | ORAL | 30 días | Diurético matutino | 30
+2 | Carvedilol | 6.25 mg | 1 tableta | BID | ORAL | 30 días | Con comidas | 60
+3 | Aspirina | 81 mg | 1 tableta | QD | ORAL | 30 días | - | 30
+----------------------------------------------------------------
+Sl.No | Nombre Medicamento | Concentración | Dosis | Frecuencia | Vía | Periodo | Observaciones | Cantidad
+1 | Furosemida | 40 mg | 1 tableta | QD | ORAL | 30 días | Diurético matutino | 30
+2 | Carvedilol | 6.25 mg | 1 tableta | BID | ORAL | 30 días | Con comidas | 60
+3 | Aspirina | 81 mg | 1 tableta | QD | ORAL | 30 días | - | 30
+----------------------------------------------------------------
+Sl.No  Nombre Medicamento  Concentración  Dosis      Frecuencia  Vía   Periodo   Observaciones        Cantidad
+1  Furosemida  40 mg    1 tableta  QD   ORAL  30 días  Diurético matutino  30
+2  Carvedilol  6.25 mg  1 tableta  BID  ORAL  30 días  Con comidas         60
+3  Aspirina    81 mg    1 tableta  QD   ORAL  30 días  -                   30
+
+
+   *** OBSERVACION: Lisinopril estaba en la orden hospitalaria pero
+       NO aparece en la lista de alta. ***
+
+----------------------------------------------------------------
+CITA DE SEGUIMIENTO
+----------------------------------------------------------------
+- Cardiología: pendiente de programar.
+
+----------------------------------------------------------------
+INSTRUCCIONES DE ALTA
+----------------------------------------------------------------
+- Pesarse a diario.
+- Restricción de sal y de líquidos.
+
+================================================================
+Fin del Documento — generado 2026-05-24 10:15 IST
+================================================================

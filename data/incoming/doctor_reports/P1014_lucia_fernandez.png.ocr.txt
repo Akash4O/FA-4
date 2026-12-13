@@ -1,0 +1,50 @@
+CENTRO MÉDICO REGIONAL ST. MARIAN
+Resumen de Alta
+
+ID del Paciente: P1014
+Nombre: Lucía Fernández
+Fecha de Nacimiento: 1990-07-19    Sexo: F
+Género: Femenino
+Edad: 35
+Dirección: Calle Río 33, Springfield, IL 62703
+Fecha de Ingreso: 2026-05-25
+Fecha de Alta: 2026-05-27
+Sala: 2C
+Cama: 19
+Línea de Servicio: Medicina General
+Médico Tratante: Dra. Patricia Soto, MD
+Médicos Consultores: Dra. Soto (Medicina General); Dr. Vega (Gastroenterología)
+Idioma del Registro: Español
+Alta Aprobada: SÍ
+
+-----------------------------------------------------------------
+DIAGNÓSTICO DE ALTA
+-----------------------------------------------------------------
+Gastroenteritis Aguda (K52.9)
+
+-----------------------------------------------------------------
+ALERGIAS
+-----------------------------------------------------------------
+Sin alergias conocidas
+
+-----------------------------------------------------------------
+RECETAS DE ALTA
+-----------------------------------------------------------------
+Sl.No | Nombre Medicamento | Concentración | Dosis | Frecuencia | Vía | Periodo | Observaciones | Cantidad
+1 | Ondansetrón | 4 mg | 1 tableta | q8h PRN | ORAL | 3 días | Náusea | 9
+2 | Paracetamol | 500 mg | 1 tableta | q6h PRN | ORAL | 5 días | Fiebre / dolor | 20
+
+-----------------------------------------------------------------
+CITA DE SEGUIMIENTO
+-----------------------------------------------------------------
+Seguimiento con PCP - 2026-06-10 con Dra. Soto
+
+-----------------------------------------------------------------
+INSTRUCCIONES DE ALTA
+-----------------------------------------------------------------
+Mantenga una buena hidratación con sales de rehidratación oral.
+Dieta blanda progresiva.
+Regrese a urgencias si hay fiebre alta, sangre en las heces o deshidratación.
+Consejería farmacéutica: completada.
+
+End of Document

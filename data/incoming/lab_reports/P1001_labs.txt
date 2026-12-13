@@ -1,0 +1,33 @@
+================================================================
+MERIDIAN CLINICAL LABORATORIES  —  LABORATORY REPORT
+================================================================
+
+Performing Lab:       Meridian Clinical Laboratories
+Accreditation:        CAP / CLIA #34D2094571
+Patient ID:           P1001
+Patient Name:         Alice Johnson
+Date of Birth:        1968-03-14
+Sex:                  Female
+Ordering Physician:   Dr. Rachel Greene, MD
+Specimen Collected:   2026-05-22
+Reported:             2026-05-23
+Report Language:      English
+
+----------------------------------------------------------------
+LABORATORY RESULTS
+----------------------------------------------------------------
+Test             | Result | Units | Reference Range | Flag
+HbA1c            | 7.4    | %     | 4.0 - 5.6       | HIGH
+LDL Cholesterol  | 132    | mg/dL | < 100           | HIGH
+Fasting Glucose  | 138    | mg/dL | 70 - 99         | HIGH
+Creatinine       | 0.9    | mg/dL | 0.6 - 1.1       | NORMAL
+
+----------------------------------------------------------------
+ABNORMAL LAB FINDINGS
+----------------------------------------------------------------
+- HbA1c 7.4% — Action: continue Metformin, recheck in 3 months.
+- LDL 132 mg/dL — Action: started Atorvastatin 20 mg QHS.
+
+================================================================
+End of Laboratory Report — Meridian Clinical Laboratories
+================================================================

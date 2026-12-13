@@ -1,0 +1,139 @@
+{
+  "bill_id": "INV-2026-1003",
+  "patient_id": "P1003",
+  "patient_name": "Sarah Williams",
+  "currency": "USD",
+  "issue_date": "2026-05-22",
+  "due_date": "2026-06-21",
+  "line_items": [
+    {
+      "item_code": "ROOM-ICU-001",
+      "description": "ICU bed (5 nights)",
+      "qty": 5,
+      "unit_price": 1800.0,
+      "total": 9000.0
+    },
+    {
+      "item_code": "ROOM-CCU-001",
+      "description": "CCU bed (5 nights)",
+      "qty": 5,
+      "unit_price": 950.0,
+      "total": 4750.0
+    },
+    {
+      "item_code": "PROC-CATH",
+      "description": "Coronary catheterization + stent",
+      "qty": 1,
+      "unit_price": 18000.0,
+      "total": 18000.0
+    },
+    {
+      "item_code": "PHARM-WARFARIN",
+      "description": "Warfarin 5 mg, 30 tabs",
+      "qty": 30,
+      "unit_price": 0.95,
+      "total": 28.5
+    },
+    {
+      "item_code": "PHARM-CLOPID",
+      "description": "Clopidogrel 75 mg, 30 tabs",
+      "qty": 30,
+      "unit_price": 1.1,
+      "total": 33.0
+    },
+    {
+      "item_code": "LAB-TROPONIN",
+      "description": "Troponin serial",
+      "qty": 4,
+      "unit_price": 75.0,
+      "total": 300.0
+    },
+    {
+      "item_code": "PROF-CARDIO",
+      "description": "Cardiologist fee",
+      "qty": 1,
+      "unit_price": 2500.0,
+      "total": 2500.0
+    }
+  ],
+  "subtotal": 34611.5,
+  "tax": 2768.92,
+  "total_amount": 37380.42,
+  "payment_status": "PAID",
+  "payment_method": "Insurance + Patient",
+  "vendor_name": "St. Marian Regional Medical Center",
+  "language": "en",
+  "bill_title": "Hospital Bill — Statement of Charges",
+  "labels": {
+    "bill_id": "Bill ID",
+    "patient_id": "Patient ID",
+    "patient_name": "Patient Name",
+    "issue_date": "Issue Date",
+    "due_date": "Due Date",
+    "currency": "Currency",
+    "item_code": "Code",
+    "description": "Description",
+    "qty": "Qty",
+    "unit_price": "Unit Price",
+    "total": "Total",
+    "subtotal": "Subtotal",
+    "tax": "Tax",
+    "total_due": "TOTAL DUE",
+    "payment_status": "Payment Status",
+    "payment_method": "Payment Method",
+    "notes": "Notes"
+  },
+  "payment_status_label": "PAID",
+  "footer": "Thank you for your payment. This receipt confirms the above charges have been settled in full. Retain this document for your records.",
+  "line_items_en": [
+    {
+      "item_code": "ROOM-ICU-001",
+      "description": "ICU bed (5 nights)",
+      "qty": 5,
+      "unit_price": 1800.0,
+      "total": 9000.0
+    },
+    {
+      "item_code": "ROOM-CCU-001",
+      "description": "CCU bed (5 nights)",
+      "qty": 5,
+      "unit_price": 950.0,
+      "total": 4750.0
+    },
+    {
+      "item_code": "PROC-CATH",
+      "description": "Coronary catheterization + stent",
+      "qty": 1,
+      "unit_price": 18000.0,
+      "total": 18000.0
+    },
+    {
+      "item_code": "PHARM-WARFARIN",
+      "description": "Warfarin 5 mg, 30 tabs",
+      "qty": 30,
+      "unit_price": 0.95,
+      "total": 28.5
+    },
+    {
+      "item_code": "PHARM-CLOPID",
+      "description": "Clopidogrel 75 mg, 30 tabs",
+      "qty": 30,
+      "unit_price": 1.1,
+      "total": 33.0
+    },
+    {
+      "item_code": "LAB-TROPONIN",
+      "description": "Troponin serial",
+      "qty": 4,
+      "unit_price": 75.0,
+      "total": 300.0
+    },
+    {
+      "item_code": "PROF-CARDIO",
+      "description": "Cardiologist fee",
+      "qty": 1,
+      "unit_price": 2500.0,
+      "total": 2500.0
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+================================================================
+SENTINEL DIAGNOSTICS  —  LABORATORY REPORT
+================================================================
+
+Performing Lab:       Sentinel Diagnostics
+Accreditation:        CAP / CLIA #22D7741903
+Patient ID:           P1008
+Patient Name:         Li Wei
+Date of Birth:        1975-12-30
+Sex:                  Male
+Ordering Physician:   Dr. Karen Wright, MD
+Specimen Collected:   2026-05-23
+Reported:             2026-05-24
+Report Language:      English
+
+----------------------------------------------------------------
+LABORATORY RESULTS
+----------------------------------------------------------------
+Test             | Result | Units    | Reference Range | Flag
+WBC              | 8.4    | x10^9/L  | 4.0 - 11.0      | NORMAL
+CRP              | 4      | mg/L     | < 5             | NORMAL
+Hemoglobin       | 14.1   | g/dL     | 13.5 - 17.5     | NORMAL
+
+----------------------------------------------------------------
+ABNORMAL LAB FINDINGS
+----------------------------------------------------------------
+- (None reported.)
+
+================================================================
+End of Laboratory Report — Sentinel Diagnostics
+================================================================

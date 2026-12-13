@@ -1,0 +1,140 @@
+{
+  "bill_id": "BILL-2026-1014",
+  "issue_date": "2026-05-27",
+  "due_date": "2026-06-26",
+  "currency": "USD",
+  "payment_status": "PAID",
+  "payment_method": "Seguro",
+  "notes": "Copago cobrado al alta.",
+  "line_items": [
+    {
+      "item_code": "ROOM-WARD",
+      "description": "Cama de sala general (2 noches)",
+      "qty": 2,
+      "unit_price": 350.0,
+      "total": 700.0
+    },
+    {
+      "item_code": "ED-VISIT",
+      "description": "Visita de urgencias (gastroenteritis)",
+      "qty": 1,
+      "unit_price": 650.0,
+      "total": 650.0
+    },
+    {
+      "item_code": "PROC-IV",
+      "description": "Rehidratación con líquidos IV",
+      "qty": 1,
+      "unit_price": 180.0,
+      "total": 180.0
+    },
+    {
+      "item_code": "PHARM-ONDAN",
+      "description": "Ondansetron 4 mg, 10 comprimidos",
+      "qty": 10,
+      "unit_price": 1.2,
+      "total": 12.0
+    },
+    {
+      "item_code": "PHARM-LOPER",
+      "description": "Loperamide 2 mg, 12 cápsulas",
+      "qty": 12,
+      "unit_price": 0.5,
+      "total": 6.0
+    },
+    {
+      "item_code": "PHARM-ACETA",
+      "description": "Acetaminophen 500 mg, 20 comprimidos",
+      "qty": 20,
+      "unit_price": 0.2,
+      "total": 4.0
+    },
+    {
+      "item_code": "PROF-MD",
+      "description": "Honorarios del médico tratante",
+      "qty": 1,
+      "unit_price": 600.0,
+      "total": 600.0
+    }
+  ],
+  "patient_id": "P1014",
+  "patient_name": "Lucía Fernández",
+  "subtotal": 2152.0,
+  "tax": 172.16,
+  "total_amount": 2324.16,
+  "language": "es",
+  "bill_title": "Factura Hospitalaria — Estado de Cargos",
+  "vendor_name": "Centro Medico Regional St. Marian",
+  "labels": {
+    "bill_id": "ID de Factura",
+    "patient_id": "ID del Paciente",
+    "patient_name": "Nombre",
+    "issue_date": "Fecha de Emisión",
+    "due_date": "Fecha de Vencimiento",
+    "currency": "Moneda",
+    "item_code": "Código",
+    "description": "Descripción",
+    "qty": "Cant.",
+    "unit_price": "Precio Unit.",
+    "total": "Total",
+    "subtotal": "Subtotal",
+    "tax": "Impuesto",
+    "total_due": "TOTAL A PAGAR",
+    "payment_status": "Estado de Pago",
+    "payment_method": "Método de Pago",
+    "notes": "Notas"
+  },
+  "payment_status_label": "PAGADO",
+  "footer": "Gracias por su pago. Este recibo confirma que los cargos anteriores han sido liquidados en su totalidad. Conserve este documento para sus registros.",
+  "line_items_en": [
+    {
+      "item_code": "ROOM-WARD",
+      "description": "Ward bed (2 nights)",
+      "qty": 2,
+      "unit_price": 350.0,
+      "total": 700.0
+    },
+    {
+      "item_code": "ED-VISIT",
+      "description": "ED visit (gastroenteritis)",
+      "qty": 1,
+      "unit_price": 650.0,
+      "total": 650.0
+    },
+    {
+      "item_code": "PROC-IV",
+      "description": "IV fluid rehydration",
+      "qty": 1,
+      "unit_price": 180.0,
+      "total": 180.0
+    },
+    {
+      "item_code": "PHARM-ONDAN",
+      "description": "Ondansetron 4 mg, 10 tabs",
+      "qty": 10,
+      "unit_price": 1.2,
+      "total": 12.0
+    },
+    {
+      "item_code": "PHARM-LOPER",
+      "description": "Loperamide 2 mg, 12 caps",
+      "qty": 12,
+      "unit_price": 0.5,
+      "total": 6.0
+    },
+    {
+      "item_code": "PHARM-ACETA",
+      "description": "Acetaminophen 500 mg, 20 tabs",
+      "qty": 20,
+      "unit_price": 0.2,
+      "total": 4.0
+    },
+    {
+      "item_code": "PROF-MD",
+      "description": "Attending physician fee",
+      "qty": 1,
+      "unit_price": 600.0,
+      "total": 600.0
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+================================================================
+ST. MARIAN REGIONAL MEDICAL CENTER  —  DISCHARGE SUMMARY
+================================================================
+
+Patient ID:           P1001
+Patient Name:         Alice Johnson
+Date of Birth:        1968-03-14
+Sex:                  Female
+Gender:               Female
+Age:                  58
+Address:              142 Maple Street, Springfield, IL 62704
+Admission Date:       2026-05-18
+Discharge Date:       2026-05-23
+Ward:                 3B
+Bed No.:              12
+Service Line:         General Medicine
+Attending Physician:  Dr. Rachel Greene, MD
+Consulting Doctors:   Dr. Patel (Endocrinology); Dr. Greene (Primary Care)
+Language of Record:   English
+Discharge OK:         YES
+
+----------------------------------------------------------------
+DISCHARGE DIAGNOSIS
+
+1. Type 2 Diabetes Mellitus (T2DM) — ICD-10: E11.9
+2. Essential Hypertension (HTN)   — ICD-10: I10
+
+----------------------------------------------------------------
+ALLERGIES
+----------------------------------------------------------------
+- Sulfa drugs (rash)
+
+----------------------------------------------------------------
+DISCHARGE PRESCRIPTIONS
+----------------------------------------------------------------
+Sl.No | Medicine Name | Strength | Dosage | Frequency | Route | Period | Remarks | Total Qty
+1 | Metformin | 500 mg | 1 tablet | BID | ORAL | 30 days | With meals | 60
+2 | Lisinopril | 10 mg | 1 tablet | QD | ORAL | 30 days | - | 30
+3 | Atorvastatin | 20 mg | 1 tablet | QHS | ORAL | 30 days | At bedtime | 30
+4 | Aspirin | 81 mg | 1 tablet | QD | ORAL | 30 days | - | 30
+----------------------------------------------------------------
+Sl.No | Medicine Name | Strength | Dosage | Frequency | Route | Period | Remarks | Total Qty
+1 | Metformin | 500 mg | 1 tablet | BID | ORAL | 30 days | With meals | 60
+2 | Lisinopril | 10 mg | 1 tablet | QD | ORAL | 30 days | - | 30
+3 | Atorvastatin | 20 mg | 1 tablet | QHS | ORAL | 30 days | At bedtime | 30
+4 | Aspirin | 81 mg | 1 tablet | QD | ORAL | 30 days | - | 30
+----------------------------------------------------------------
+Sl.No  Medicine Name       Strength  Dosage     Frequency  Route  Period    Remarks              Total Qty
+1  Metformin      500 mg  1 tablet  BID   ORAL  30 days  With meals           60
+2  Lisinopril     10 mg   1 tablet  QD    ORAL  30 days  -                    30
+3  Atorvastatin   20 mg   1 tablet  QHS   ORAL  30 days  At bedtime           30
+4  Aspirin        81 mg   1 tablet  QD    ORAL  30 days  -                    30
+
+
+
+----------------------------------------------------------------
+FOLLOW-UP APPOINTMENT
+----------------------------------------------------------------
+- Endocrinology clinic on 2026-06-06 with Dr. Patel.
+- PCP follow-up on 2026-05-30 with Dr. Greene.
+
+----------------------------------------------------------------
+DISCHARGE INSTRUCTIONS
+----------------------------------------------------------------
+- Continue diabetic diet, 30 min walking 5x/week.
+- Self-monitor BP and blood glucose daily, log readings.
+- Return to ED for chest pain, severe SOB, or BG > 300.
+- Pharmacist counseling completed for all medications.
+
+================================================================
+End of Document — generated 2026-05-23 14:22 IST
+================================================================

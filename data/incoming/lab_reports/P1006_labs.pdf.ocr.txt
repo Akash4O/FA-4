@@ -1,0 +1,30 @@
+COREHEALTH REFERENCE LAB
+Laboratory Report
+
+Performing Lab: CoreHealth Reference Lab
+Accreditation: CAP / CLIA #14D2270669
+Patient ID: P1006
+Patient Name: John Doe
+Admission Date: 2026-05-18
+Discharge Date: 2026-05-22
+Ordering Physician: Dr. Mira Sato, MD
+Specimen Collected: 2026-05-21
+Reported: 2026-05-22
+Report Language: English
+
+----------------------------------------------------------------
+LABORATORY RESULTS
+----------------------------------------------------------------
+Test            Result   Units     Reference Range   Flag
+Hemoglobin      9.8      g/dL      13.5 - 17.5       LOW
+Ferritin        18       ng/mL     30 - 400          LOW
+Stool Occult Blood  Positive       Negative          HIGH
+
+----------------------------------------------------------------
+ABNORMAL LAB FINDINGS
+----------------------------------------------------------------
+- (None reported on this discharge lab requisition.)
+
+----------------------------------------------------------------
+End of Laboratory Report - CoreHealth Reference Lab
+----------------------------------------------------------------

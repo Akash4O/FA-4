@@ -1,0 +1,79 @@
+================================================================
+ST. MARIAN REGIONAL MEDICAL CENTER  —  DISCHARGE SUMMARY
+================================================================
+
+Patient ID:           P1003
+Patient Name:         Sarah Williams
+Date of Birth:        1959-11-02
+Sex:                  Female
+Gender:               Female
+Age:                  66
+Address:              88 Lakeview Drive, Springfield, IL 62702
+Admission Date:       2026-05-12
+Discharge Date:       2026-05-22
+Ward:                 CCU
+Bed No.:              4
+Service Line:         Cardiology
+Attending Physician:  Dr. James O'Connor, MD
+Consulting Doctors:   Dr. Whitfield (Cardiology); Dr. Greene (Primary Care)
+Language of Record:   English
+Discharge OK:         YES
+
+----------------------------------------------------------------
+DISCHARGE DIAGNOSIS
+
+1. Acute Myocardial Infarction (MI) — ICD-10: I21.9
+2. Coronary Artery Disease (CAD)   — ICD-10: I25.10
+3. Type 2 Diabetes Mellitus        — ICD-10: E11.9
+
+----------------------------------------------------------------
+ALLERGIES
+----------------------------------------------------------------
+- No known drug allergies (NKDA)
+
+----------------------------------------------------------------
+DISCHARGE PRESCRIPTIONS
+----------------------------------------------------------------
+Sl.No | Medicine Name | Strength | Dosage | Frequency | Route | Period | Remarks | Total Qty
+1 | Aspirin | 81 mg | 1 tablet | QD | ORAL | 30 days | - | 30
+2 | Clopidogrel | 75 mg | 1 tablet | QD | ORAL | 30 days | - | 30
+3 | Atorvastatin | 80 mg | 1 tablet | QHS | ORAL | 30 days | High-intensity statin | 30
+4 | Metoprolol succinate | 50 mg | 1 tablet | QD | ORAL | 30 days | - | 30
+5 | Warfarin | 5 mg | 1 tablet | QD | ORAL | 30 days | INR monitoring | 30
+6 | Metformin | 500 mg | 1 tablet | BID | ORAL | 30 days | - | 60
+----------------------------------------------------------------
+Sl.No | Medicine Name | Strength | Dosage | Frequency | Route | Period | Remarks | Total Qty
+1 | Aspirin | 81 mg | 1 tablet | QD | ORAL | 30 days | - | 30
+2 | Clopidogrel | 75 mg | 1 tablet | QD | ORAL | 30 days | - | 30
+3 | Atorvastatin | 80 mg | 1 tablet | QHS | ORAL | 30 days | High-intensity statin | 30
+4 | Metoprolol succinate | 50 mg | 1 tablet | QD | ORAL | 30 days | - | 30
+5 | Warfarin | 5 mg | 1 tablet | QD | ORAL | 30 days | INR monitoring | 30
+6 | Metformin | 500 mg | 1 tablet | BID | ORAL | 30 days | - | 60
+----------------------------------------------------------------
+Sl.No  Medicine Name       Strength  Dosage     Frequency  Route  Period    Remarks              Total Qty
+1  Aspirin                 81 mg   1 tablet  QD    ORAL  30 days  -                    30
+2  Clopidogrel             75 mg   1 tablet  QD    ORAL  30 days  -                    30
+3  Atorvastatin            80 mg   1 tablet  QHS   ORAL  30 days  High-intensity statin 30
+4  Metoprolol succinate    50 mg   1 tablet  QD    ORAL  30 days  -                    30
+5  Warfarin                5 mg    1 tablet  QD    ORAL  30 days  INR monitoring       30
+6  Metformin               500 mg  1 tablet  BID   ORAL  30 days  -                    60
+
+
+
+----------------------------------------------------------------
+FOLLOW-UP APPOINTMENT
+----------------------------------------------------------------
+- Cardiology with Dr. O'Connor on 2026-05-30.
+- Cardiac rehab intake on 2026-06-02.
+
+----------------------------------------------------------------
+DISCHARGE INSTRUCTIONS
+----------------------------------------------------------------
+- Cardiac diet, 1.5 g sodium/day, fluid restriction not required.
+- Walk 10–15 minutes 2x/day, increase as tolerated.
+- Return to ED for chest pain, syncope, or bleeding.
+- *** Warfarin counseling NOT documented in this note ***
+
+================================================================
+End of Document — generated 2026-05-22 16:40 IST
+================================================================

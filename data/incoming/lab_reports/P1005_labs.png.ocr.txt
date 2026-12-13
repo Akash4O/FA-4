@@ -1,0 +1,28 @@
+SUMMIT REFERENCE LABS
+Laboratory Report - Handwritten
+
+Performing Lab: Summit Reference Labs
+Accreditation: CAP / CLIA #08D3361270
+Patient ID: P1005
+Patient Name: Emily Carter
+DOB: 1995-04-22  Sex: F
+Ordering Physician: Dr. Helena Park, MD
+Specimen Collected: 2026-05-22
+Reported: 2026-05-23
+Report Language: English
+
+----------------------------------------------------------------
+LABORATORY RESULTS
+----------------------------------------------------------------
+Peak Flow       Improved to baseline      NORMAL
+WBC             7.6  x10^9/L   4.0 - 11.0  NORMAL
+Eosinophils     0.2  x10^9/L   0.0 - 0.5   NORMAL
+
+----------------------------------------------------------------
+ABNORMAL LAB FINDINGS
+----------------------------------------------------------------
+- (None reported.)
+
+----------------------------------------------------------------
+End of Laboratory Report - Summit Reference Labs
+----------------------------------------------------------------

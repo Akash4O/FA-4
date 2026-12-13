@@ -1,0 +1,112 @@
+{
+  "bill_id": "INV-2026-1006",
+  "patient_id": "P1006",
+  "patient_name": "John Doe",
+  "currency": "USD",
+  "issue_date": "2026-05-22",
+  "due_date": "2026-06-21",
+  "line_items": [
+    {
+      "item_code": "ROOM-WARD-001",
+      "description": "Ward bed (4 nights)",
+      "qty": 4,
+      "unit_price": 350.0,
+      "total": 1400.0
+    },
+    {
+      "item_code": "PROC-COLON",
+      "description": "Colonoscopy + polypectomy",
+      "qty": 1,
+      "unit_price": 4200.0,
+      "total": 4200.0
+    },
+    {
+      "item_code": "PHARM-PANTO",
+      "description": "Pantoprazole 40 mg, 30 tabs",
+      "qty": 30,
+      "unit_price": 1.2,
+      "total": 36.0
+    },
+    {
+      "item_code": "LAB-CBC",
+      "description": "Complete blood count",
+      "qty": 1,
+      "unit_price": 45.0,
+      "total": 45.0
+    },
+    {
+      "item_code": "PROF-GI",
+      "description": "Gastroenterologist fee",
+      "qty": 1,
+      "unit_price": 1500.0,
+      "total": 1500.0
+    }
+  ],
+  "subtotal": 7181.0,
+  "tax": 574.48,
+  "total_amount": 7755.48,
+  "payment_status": "UNPAID",
+  "payment_method": "Not yet provided",
+  "vendor_name": "St. Marian Regional Medical Center",
+  "notes": "Patient self-pay; financial counseling pending.",
+  "language": "en",
+  "bill_title": "Hospital Bill — Statement of Charges",
+  "labels": {
+    "bill_id": "Bill ID",
+    "patient_id": "Patient ID",
+    "patient_name": "Patient Name",
+    "issue_date": "Issue Date",
+    "due_date": "Due Date",
+    "currency": "Currency",
+    "item_code": "Code",
+    "description": "Description",
+    "qty": "Qty",
+    "unit_price": "Unit Price",
+    "total": "Total",
+    "subtotal": "Subtotal",
+    "tax": "Tax",
+    "total_due": "TOTAL DUE",
+    "payment_status": "Payment Status",
+    "payment_method": "Payment Method",
+    "notes": "Notes"
+  },
+  "payment_status_label": "UNPAID",
+  "footer": "This statement is auto-generated. Please remit payment by the due date or contact the financial counseling office to arrange a payment plan.",
+  "line_items_en": [
+    {
+      "item_code": "ROOM-WARD-001",
+      "description": "Ward bed (4 nights)",
+      "qty": 4,
+      "unit_price": 350.0,
+      "total": 1400.0
+    },
+    {
+      "item_code": "PROC-COLON",
+      "description": "Colonoscopy + polypectomy",
+      "qty": 1,
+      "unit_price": 4200.0,
+      "total": 4200.0
+    },
+    {
+      "item_code": "PHARM-PANTO",
+      "description": "Pantoprazole 40 mg, 30 tabs",
+      "qty": 30,
+      "unit_price": 1.2,
+      "total": 36.0
+    },
+    {
+      "item_code": "LAB-CBC",
+      "description": "Complete blood count",
+      "qty": 1,
+      "unit_price": 45.0,
+      "total": 45.0
+    },
+    {
+      "item_code": "PROF-GI",
+      "description": "Gastroenterologist fee",
+      "qty": 1,
+      "unit_price": 1500.0,
+      "total": 1500.0
+    }
+  ]
+}

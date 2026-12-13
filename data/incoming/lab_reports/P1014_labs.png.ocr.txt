@@ -1,0 +1,29 @@
+LABORATORIO BIOANDES
+Informe de Laboratorio - Manuscrito
+
+Laboratorio: Laboratorio BioAndes
+Acreditación: ISO 15189 / Reg. #ES-90551
+ID del Paciente: P1014
+Nombre: Lucía Fernández
+Fecha de Nacimiento: 1990-07-19    Sexo: F
+Médico Solicitante: Dra. Patricia Soto, MD
+Muestra Tomada: 2026-05-26
+Informado: 2026-05-27
+Idioma del Informe: Español
+
+-----------------------------------------------------------------
+PANEL DE LABORATORIO
+-----------------------------------------------------------------
+Prueba          Resultado   Unidades   Rango de Referencia   Indicador
+Sodio           139         mmol/L     135 - 145             NORMAL
+Potasio         3.8         mmol/L     3.5 - 5.1             NORMAL
+Coprocultivo    Negativo                                     NORMAL
+
+-----------------------------------------------------------------
+RESULTADOS DE LABORATORIO ANORMALES
+-----------------------------------------------------------------
+- (Sin hallazgos anormales reportados.)
+
+-----------------------------------------------------------------
+Fin del Informe de Laboratorio - Laboratorio BioAndes
+-----------------------------------------------------------------

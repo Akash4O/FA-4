@@ -1,0 +1,30 @@
+NORTHGATE CLINICAL LABS
+Laboratory Report - Handwritten
+
+Performing Lab: Northgate Clinical Labs
+Accreditation: CAP / CLIA #27D8804512
+Patient ID: P1011
+Patient Name: Sophia Martinez
+DOB: 1988-09-15  Sex: F
+Ordering Physician: Dr. Daniel Brooks, MD
+Specimen Collected: 2026-05-23
+Reported: 2026-05-24
+Report Language: English
+
+----------------------------------------------------------------
+LABORATORY RESULTS
+----------------------------------------------------------------
+Test            Result   Units     Reference Range   Flag
+WBC             12.8     x10^9/L   4.0 - 11.0        HIGH
+CRP             62       mg/L      < 5               HIGH
+Hemoglobin      13.0     g/dL      12.0 - 15.5       NORMAL
+
+----------------------------------------------------------------
+ABNORMAL LAB FINDINGS
+----------------------------------------------------------------
+WBC 12.8 - Action: trending down with antibiotics; recheck in 1 week
+CRP 62 mg/L - Action: trending down with antibiotics
+
+----------------------------------------------------------------
+End of Laboratory Report - Northgate Clinical Labs
+----------------------------------------------------------------

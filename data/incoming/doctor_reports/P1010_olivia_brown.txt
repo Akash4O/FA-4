@@ -1,0 +1,68 @@
+================================================================
+ST. MARIAN REGIONAL MEDICAL CENTER  —  DISCHARGE SUMMARY
+================================================================
+
+Patient ID:           P1010
+Patient Name:         Olivia Brown
+Date of Birth:        1990-08-17
+Sex:                  Female
+Gender:               Female
+Age:                  35
+Address:              204 Willow Street, Springfield, IL 62701
+Admission Date:       2026-05-22
+Discharge Date:       2026-05-23
+Ward:                 2B
+Bed No.:              15
+Service Line:         General Medicine
+Attending Physician:  Dr. Henry Patel, MD
+Consulting Doctors:   Dr. Sandoval (Pulmonology); Dr. Patel (Primary Care)
+Language of Record:   English
+Discharge OK:         YES
+
+----------------------------------------------------------------
+DISCHARGE DIAGNOSIS
+
+1. Acute Asthma Exacerbation — ICD-10: J45.909
+
+----------------------------------------------------------------
+ALLERGIES
+----------------------------------------------------------------
+- No known drug allergies (NKDA)
+
+----------------------------------------------------------------
+DISCHARGE PRESCRIPTIONS
+----------------------------------------------------------------
+Sl.No | Medicine Name | Strength | Dosage | Frequency | Route | Period | Remarks | Total Qty
+1 | Albuterol HFA | 90 mcg | 2 puffs | q4h PRN | INHALATION | 30 days | Rescue | 1 inhaler
+2 | Fluticasone HFA | 110 mcg | 2 puffs | BID | INHALATION | 30 days | Controller | 1 inhaler
+3 | Prednisone | 40 mg | 1 tablet | QD | ORAL | 5 days | Short course | 5
+----------------------------------------------------------------
+Sl.No | Medicine Name | Strength | Dosage | Frequency | Route | Period | Remarks | Total Qty
+1 | Albuterol HFA | 90 mcg | 2 puffs | q4h PRN | INHALATION | 30 days | Rescue | 1 inhaler
+2 | Fluticasone HFA | 110 mcg | 2 puffs | BID | INHALATION | 30 days | Controller | 1 inhaler
+3 | Prednisone | 40 mg | 1 tablet | QD | ORAL | 5 days | Short course | 5
+----------------------------------------------------------------
+Sl.No  Medicine Name       Strength  Dosage     Frequency  Route  Period    Remarks              Total Qty
+1  Albuterol HFA    90 mcg  2 puffs  q4h PRN  INHALATION  30 days  Rescue           1 inhaler
+2  Fluticasone HFA  110 mcg 2 puffs  BID       INHALATION  30 days  Controller       1 inhaler
+3  Prednisone       40 mg   1 tablet QD         ORAL        5 days   Short course     5
+
+
+
+----------------------------------------------------------------
+FOLLOW-UP APPOINTMENT
+----------------------------------------------------------------
+- Pulmonology with Dr. Patel on 2026-06-13.
+- PCP follow-up on 2026-05-30.
+
+----------------------------------------------------------------
+DISCHARGE INSTRUCTIONS
+----------------------------------------------------------------
+- Use Albuterol for acute wheeze; Fluticasone for daily control.
+- Follow asthma action plan provided in patient packet.
+- Return to ED for severe SOB or peak-flow < 50% personal best.
+- Pharmacist counseling completed.
+
+================================================================
+End of Document — generated 2026-05-23 12:05 IST
+================================================================

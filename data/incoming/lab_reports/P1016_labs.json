@@ -1,0 +1,24 @@
+{
+  "patient_id": "P1016",
+  "patient_name": "Lukas Müller",
+  "dob": "1978-04-05",
+  "sex": "M",
+  "service_line": "Allgemeinmedizin",
+  "performing_lab": "Rheinland Medizinlabor",
+  "lab_accreditation": "DIN EN ISO 15189 / Reg. #DE-31204",
+  "attending_physician": "Dr. Hannah Vogel, MD",
+  "specimen_collected": "2026-05-25",
+  "reported": "2026-05-27",
+  "language": "de",
+  "report_language_label": "Deutsch",
+  "report_title": "Laborbericht",
+  "related_diagnosis": "Ambulant erworbene Pneumonie (J18.9)",
+  "lab_results": [
+    {"untersuchung": "Leukozyten", "ergebnis": "9.2", "einheit": "x10^9/L", "referenzbereich": "4.0 - 11.0", "bewertung": "NORMAL"},
+    {"untersuchung": "CRP", "ergebnis": "48", "einheit": "mg/L", "referenzbereich": "< 5", "bewertung": "HOCH"},
+    {"untersuchung": "Procalcitonin", "ergebnis": "0.3", "einheit": "ng/mL", "referenzbereich": "< 0.5", "bewertung": "NORMAL"}
+  ],
+  "abnormal_labs": [],
+  "kommentar": "Keine ausstehenden abnormen Befunde, die eine dokumentierte Maßnahme erfordern.",
+  "raw_text": "ST. MARIAN REGIONALES MEDIZINISCHES ZENTRUM\nLABORBERICHT — Rheinland Medizinlabor\n\nSprache des Berichts: Deutsch\nVerbundene Diagnose: Ambulant erworbene Pneumonie (J18.9).\nDie Laborwerte wurden überprüft. Das CRP ist leicht erhöht und im Rahmen der ambulant erworbenen Pneumonie rückläufig. Es liegen keine ausstehenden abnormen Befunde vor, die eine dokumentierte Maßnahme erfordern."
+}

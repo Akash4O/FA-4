@@ -1,0 +1,139 @@
+{
+  "bill_id": "INV-2026-1001",
+  "patient_id": "P1001",
+  "patient_name": "Alice Johnson",
+  "currency": "USD",
+  "issue_date": "2026-05-23",
+  "due_date": "2026-06-22",
+  "line_items": [
+    {
+      "item_code": "ROOM-WARD-001",
+      "description": "Ward bed (5 nights)",
+      "qty": 5,
+      "unit_price": 350.0,
+      "total": 1750.0
+    },
+    {
+      "item_code": "PHARM-METFORMIN",
+      "description": "Metformin 500 mg, 60 tabs",
+      "qty": 60,
+      "unit_price": 0.4,
+      "total": 24.0
+    },
+    {
+      "item_code": "PHARM-LISINOPRIL",
+      "description": "Lisinopril 10 mg, 30 tabs",
+      "qty": 30,
+      "unit_price": 0.6,
+      "total": 18.0
+    },
+    {
+      "item_code": "PHARM-ATORVA",
+      "description": "Atorvastatin 20 mg, 30 tabs",
+      "qty": 30,
+      "unit_price": 0.85,
+      "total": 25.5
+    },
+    {
+      "item_code": "LAB-HBA1C",
+      "description": "HbA1c lab",
+      "qty": 1,
+      "unit_price": 65.0,
+      "total": 65.0
+    },
+    {
+      "item_code": "LAB-LIPID",
+      "description": "Lipid panel",
+      "qty": 1,
+      "unit_price": 90.0,
+      "total": 90.0
+    },
+    {
+      "item_code": "PROF-MD",
+      "description": "Attending physician fee",
+      "qty": 1,
+      "unit_price": 600.0,
+      "total": 600.0
+    }
+  ],
+  "subtotal": 2572.5,
+  "tax": 205.8,
+  "total_amount": 2778.3,
+  "payment_status": "PAID",
+  "payment_method": "Insurance + Co-pay",
+  "vendor_name": "St. Marian Regional Medical Center",
+  "language": "en",
+  "bill_title": "Hospital Bill — Statement of Charges",
+  "labels": {
+    "bill_id": "Bill ID",
+    "patient_id": "Patient ID",
+    "patient_name": "Patient Name",
+    "issue_date": "Issue Date",
+    "due_date": "Due Date",
+    "currency": "Currency",
+    "item_code": "Code",
+    "description": "Description",
+    "qty": "Qty",
+    "unit_price": "Unit Price",
+    "total": "Total",
+    "subtotal": "Subtotal",
+    "tax": "Tax",
+    "total_due": "TOTAL DUE",
+    "payment_status": "Payment Status",
+    "payment_method": "Payment Method",
+    "notes": "Notes"
+  },
+  "payment_status_label": "PAID",
+  "footer": "Thank you for your payment. This receipt confirms the above charges have been settled in full. Retain this document for your records.",
+  "line_items_en": [
+    {
+      "item_code": "ROOM-WARD-001",
+      "description": "Ward bed (5 nights)",
+      "qty": 5,
+      "unit_price": 350.0,
+      "total": 1750.0
+    },
+    {
+      "item_code": "PHARM-METFORMIN",
+      "description": "Metformin 500 mg, 60 tabs",
+      "qty": 60,
+      "unit_price": 0.4,
+      "total": 24.0
+    },
+    {
+      "item_code": "PHARM-LISINOPRIL",
+      "description": "Lisinopril 10 mg, 30 tabs",
+      "qty": 30,
+      "unit_price": 0.6,
+      "total": 18.0
+    },
+    {
+      "item_code": "PHARM-ATORVA",
+      "description": "Atorvastatin 20 mg, 30 tabs",
+      "qty": 30,
+      "unit_price": 0.85,
+      "total": 25.5
+    },
+    {
+      "item_code": "LAB-HBA1C",
+      "description": "HbA1c lab",
+      "qty": 1,
+      "unit_price": 65.0,
+      "total": 65.0
+    },
+    {
+      "item_code": "LAB-LIPID",
+      "description": "Lipid panel",
+      "qty": 1,
+      "unit_price": 90.0,
+      "total": 90.0
+    },
+    {
+      "item_code": "PROF-MD",
+      "description": "Attending physician fee",
+      "qty": 1,
+      "unit_price": 600.0,
+      "total": 600.0
+    }
+  ]
+}

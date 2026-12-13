@@ -1,0 +1,58 @@
+ST. MARIAN REGIONAL MEDICAL CENTER
+Discharge Summary - Handwritten
+
+Patient ID: P1011
+Patient Name: Sophia Martinez
+DOB: 1988-09-15  Sex: F
+Gender: Female
+Age: 37
+Address: 12 Harbor View Road, Springfield, IL 62701
+Admission Date: 2026-05-21
+Discharge Date: 2026-05-24
+Ward: 2B
+Bed No.: 8
+Service Line: General Medicine
+Attending Physician: Dr. Daniel Brooks, MD
+Consulting Doctors: Dr. Brooks (Primary Care); Dr. Ferreira (Pulmonology)
+Language of Record: English
+Discharge OK: YES
+
+DISCHARGE DIAGNOSIS
+Community-Acquired Pneumonia (J18.9)
+
+ALLERGIES
+NKDA
+
+----------------------------------------------------------------
+DISCHARGE PRESCRIPTIONS
+----------------------------------------------------------------
+Sl.No | Medicine Name | Strength | Dosage | Frequency | Route | Period | Remarks | Total Qty
+1 | Amoxicillin | 875 mg | 1 tablet | BID | ORAL | 7 days | With food | 14
+2 | Azithromycin | 500 mg | 1 tablet | QD | ORAL | 5 days | Complete course | 5
+3 | Acetaminophen | 500 mg | 1 tablet | q6h PRN | ORAL | 7 days | PRN fever/pain | 28
+----------------------------------------------------------------
+Sl.No | Medicine Name | Strength | Dosage | Frequency | Route | Period | Remarks | Total Qty
+1 | Amoxicillin | 875 mg | 1 tablet | BID | ORAL | 7 days | With food | 14
+2 | Azithromycin | 500 mg | 1 tablet | QD | ORAL | 5 days | Complete course | 5
+3 | Acetaminophen | 500 mg | 1 tablet | q6h PRN | ORAL | 7 days | PRN fever/pain | 28
+----------------------------------------------------------------
+Sl.No | Medicine Name | Strength | Dosage | Frequency | Route | Period | Remarks | Total Qty
+1 | Amoxicillin | 875 mg | 1 tablet | BID | ORAL | 7 days | With food | 14
+2 | Azithromycin | 500 mg | 1 tablet | QD | ORAL | 5 days | Complete course | 5
+3 | Acetaminophen | 500 mg | 1 tablet | q6h PRN | ORAL | 7 days | PRN fever/pain | 28
+----------------------------------------------------------------
+Sl.No | Medicine Name | Strength | Dosage | Frequency | Route | Period | Remarks | Total Qty
+1 | Amoxicillin | 875 mg | 1 tablet | BID | ORAL | 7 days | With food | 14
+2 | Azithromycin | 500 mg | 1 tablet | QD | ORAL | 5 days | Complete course | 5
+3 | Acetaminophen | 500 mg | 1 tablet | q6h PRN | ORAL | 7 days | PRN fever/pain | 28
+
+
+FOLLOW-UP APPOINTMENT
+PCP follow-up on 2026-05-31 with Dr. Brooks
+Repeat CXR in 4-6 weeks if symptoms persist
+
+DISCHARGE INSTRUCTIONS
+Complete full course of antibiotics.
+Drink plenty of fluids; rest at home.
+Return to ED for high fever, severe SOB, or chest pain.
+Pharmacist counseling: completed.

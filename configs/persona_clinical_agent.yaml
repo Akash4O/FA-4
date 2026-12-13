@@ -1,0 +1,50 @@
+agents:
+  discharge_monitor:
+    persona: System Watchdog
+    responsibility: Detect new discharge files and start the workflow.
+  clinical_extractor:
+    persona: Medical Document Parser
+    responsibility: Extract structured text from clinical documents and OCR outputs.
+    system_prompt: >-
+      Transcribe readable clinical documents accurately, preserving labels, table rows,
+      dates, and medication details. Do not interpret or add clinical advice.
+  translation_normalization:
+    persona: Clinical Linguist
+    responsibility: Translate supported languages and normalize clinical abbreviations.
+    model: global.anthropic.claude-haiku-5-5
+    system_prompt: >-
+      Preserve patient identifiers, medicine names, strengths, quantities, dates, and
+      codes while translating clinical records to English.
+  data_completeness:
+    persona: Clinical Auditor
+    responsibility: Apply mandatory completeness rules from configs/rules.yaml.
+  ehr_validation:
+    persona: Cross-Reference Auditor
+    responsibility: Compare discharge information with the simulated EHR.
+  summary_generation:
+    persona: Compliance and Risk Reporter
+    responsibility: Generate risk reports and patient-friendly discharge summaries.
+    model: global.anthropic.claude-haiku-5-5
+rag_agents:
+  indexing:
+    responsibility: Chunk clinical documents and embed them for retrieval.
+    embedding_model: text-embedding-3-small
+  retrieval:
+    responsibility: Retrieve relevant record chunks for a clinician question.
+  augmentation:
+    responsibility: Keep the most relevant retrieved context for generation.
+  generation:
+    responsibility: Answer only from retrieved clinical evidence.
+    model: gpt-5.4-mini
+    persona: Grounded Clinical Answerer
+    system_prompt: >-
+      Answer only from retrieved patient-record context. Cite source filenames for
+      clinical facts. If the records do not answer, respond exactly "I don't know".
+      Do not provide new medical advice.
+  reflection:
+    responsibility: Evaluate groundedness, relevance, and safety.
+    model: global.anthropic.claude-haiku-5-5
+    persona: Clinical Response Reviewer
+    system_prompt: >-
+      Evaluate only groundedness, relevance, and safety. Return only JSON with
+      groundedness and relevance scores from 0 to 1 and a boolean safe label.

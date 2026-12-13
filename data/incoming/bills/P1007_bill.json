@@ -1,0 +1,125 @@
+{
+  "bill_id": "INV-2026-1007",
+  "patient_id": "P1007",
+  "patient_name": "Maria Garcia",
+  "currency": "USD",
+  "issue_date": "2026-05-24",
+  "due_date": "2026-06-23",
+  "line_items": [
+    {
+      "item_code": "ROOM-CCU-001",
+      "description": "Cama UCC (5 noches)",
+      "qty": 5,
+      "unit_price": 950.0,
+      "total": 4750.0
+    },
+    {
+      "item_code": "PHARM-FUROSEMIDE",
+      "description": "Furosemide 40 mg, 30 comprimidos",
+      "qty": 30,
+      "unit_price": 0.3,
+      "total": 9.0
+    },
+    {
+      "item_code": "PHARM-CARVEDIL",
+      "description": "Carvedilol 6.25 mg, 60 comprimidos",
+      "qty": 60,
+      "unit_price": 0.7,
+      "total": 42.0
+    },
+    {
+      "item_code": "LAB-BNP",
+      "description": "BNP laboratorio",
+      "qty": 2,
+      "unit_price": 110.0,
+      "total": 220.0
+    },
+    {
+      "item_code": "IMG-ECHO",
+      "description": "Ecocardiograma",
+      "qty": 1,
+      "unit_price": 850.0,
+      "total": 850.0
+    },
+    {
+      "item_code": "PROF-CARDIO",
+      "description": "Honorarios del cardiólogo",
+      "qty": 1,
+      "unit_price": 1200.0,
+      "total": 1200.0
+    }
+  ],
+  "subtotal": 7071.0,
+  "tax": 565.68,
+  "total_amount": 7636.68,
+  "payment_status": "PAID",
+  "payment_method": "Seguro",
+  "vendor_name": "Centro Medico Regional St. Marian",
+  "language": "es",
+  "bill_title": "Factura Hospitalaria — Estado de Cargos",
+  "labels": {
+    "bill_id": "ID de Factura",
+    "patient_id": "ID del Paciente",
+    "patient_name": "Nombre",
+    "issue_date": "Fecha de Emisión",
+    "due_date": "Fecha de Vencimiento",
+    "currency": "Moneda",
+    "item_code": "Código",
+    "description": "Descripción",
+    "qty": "Cant.",
+    "unit_price": "Precio Unit.",
+    "total": "Total",
+    "subtotal": "Subtotal",
+    "tax": "Impuesto",
+    "total_due": "TOTAL A PAGAR",
+    "payment_status": "Estado de Pago",
+    "payment_method": "Método de Pago",
+    "notes": "Notas"
+  },
+  "payment_status_label": "PAGADO",
+  "footer": "Gracias por su pago. Este recibo confirma que los cargos anteriores han sido liquidados en su totalidad. Conserve este documento para sus registros.",
+  "line_items_en": [
+    {
+      "item_code": "ROOM-CCU-001",
+      "description": "CCU bed (5 nights)",
+      "qty": 5,
+      "unit_price": 950.0,
+      "total": 4750.0
+    },
+    {
+      "item_code": "PHARM-FUROSEMIDE",
+      "description": "Furosemide 40 mg, 30 tabs",
+      "qty": 30,
+      "unit_price": 0.3,
+      "total": 9.0
+    },
+    {
+      "item_code": "PHARM-CARVEDIL",
+      "description": "Carvedilol 6.25 mg, 60 tabs",
+      "qty": 60,
+      "unit_price": 0.7,
+      "total": 42.0
+    },
+    {
+      "item_code": "LAB-BNP",
+      "description": "BNP lab",
+      "qty": 2,
+      "unit_price": 110.0,
+      "total": 220.0
+    },
+    {
+      "item_code": "IMG-ECHO",
+      "description": "Echocardiogram",
+      "qty": 1,
+      "unit_price": 850.0,
+      "total": 850.0
+    },
+    {
+      "item_code": "PROF-CARDIO",
+      "description": "Cardiologist fee",
+      "qty": 1,
+      "unit_price": 1200.0,
+      "total": 1200.0
+    }
+  ]
+}

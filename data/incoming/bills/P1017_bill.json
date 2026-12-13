@@ -1,0 +1,126 @@
+{
+  "bill_id": "BILL-2026-1017",
+  "issue_date": "2026-05-27",
+  "due_date": "2026-06-26",
+  "currency": "EUR",
+  "payment_status": "PAID",
+  "payment_method": "Assurance",
+  "notes": null,
+  "line_items": [
+    {
+      "item_code": "ROOM-WARD",
+      "description": "Lit d'hospitalisation (5 nuits)",
+      "qty": 5,
+      "unit_price": 350.0,
+      "total": 1750.0
+    },
+    {
+      "item_code": "PHARM-CIPRO",
+      "description": "Ciprofloxacin 500 mg, 14 comprimés",
+      "qty": 14,
+      "unit_price": 0.9,
+      "total": 12.6
+    },
+    {
+      "item_code": "PHARM-ACETA",
+      "description": "Acetaminophen 500 mg, 20 comprimés",
+      "qty": 20,
+      "unit_price": 0.2,
+      "total": 4.0
+    },
+    {
+      "item_code": "LAB-UA",
+      "description": "Analyse d'urine",
+      "qty": 1,
+      "unit_price": 55.0,
+      "total": 55.0
+    },
+    {
+      "item_code": "IMG-US",
+      "description": "Échographie rénale",
+      "qty": 1,
+      "unit_price": 450.0,
+      "total": 450.0
+    },
+    {
+      "item_code": "PROF-MD",
+      "description": "Honoraires du médecin traitant",
+      "qty": 1,
+      "unit_price": 600.0,
+      "total": 600.0
+    }
+  ],
+  "patient_id": "P1017",
+  "patient_name": "Camille Laurent",
+  "subtotal": 2871.6,
+  "tax": 229.73,
+  "total_amount": 3101.33,
+  "language": "fr",
+  "bill_title": "Facture Hospitalière — Relevé des Frais",
+  "vendor_name": "Centre Médical Régional St. Marian",
+  "labels": {
+    "bill_id": "N° de Facture",
+    "patient_id": "ID du Patient",
+    "patient_name": "Nom",
+    "issue_date": "Date d'Émission",
+    "due_date": "Date d'Échéance",
+    "currency": "Devise",
+    "item_code": "Code",
+    "description": "Description",
+    "qty": "Qté",
+    "unit_price": "Prix Unitaire",
+    "total": "Total",
+    "subtotal": "Sous-total",
+    "tax": "Taxe",
+    "total_due": "TOTAL À PAYER",
+    "payment_status": "Statut de Paiement",
+    "payment_method": "Mode de Paiement",
+    "notes": "Remarques"
+  },
+  "payment_status_label": "PAYÉ",
+  "footer": "Merci pour votre paiement. Ce reçu confirme que les frais ci-dessus ont été réglés intégralement. Conservez ce document pour vos dossiers.",
+  "line_items_en": [
+    {
+      "item_code": "ROOM-WARD",
+      "description": "Ward bed (5 nights)",
+      "qty": 5,
+      "unit_price": 350.0,
+      "total": 1750.0
+    },
+    {
+      "item_code": "PHARM-CIPRO",
+      "description": "Ciprofloxacin 500 mg, 14 tabs",
+      "qty": 14,
+      "unit_price": 0.9,
+      "total": 12.6
+    },
+    {
+      "item_code": "PHARM-ACETA",
+      "description": "Acetaminophen 500 mg, 20 tabs",
+      "qty": 20,
+      "unit_price": 0.2,
+      "total": 4.0
+    },
+    {
+      "item_code": "LAB-UA",
+      "description": "Urinalysis panel",
+      "qty": 1,
+      "unit_price": 55.0,
+      "total": 55.0
+    },
+    {
+      "item_code": "IMG-US",
+      "description": "Renal ultrasound",
+      "qty": 1,
+      "unit_price": 450.0,
+      "total": 450.0
+    },
+    {
+      "item_code": "PROF-MD",
+      "description": "Attending physician fee",
+      "qty": 1,
+      "unit_price": 600.0,
+      "total": 600.0
+    }
+  ]
+}

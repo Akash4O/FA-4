@@ -1,0 +1,140 @@
+{
+  "bill_id": "BILL-2026-1013",
+  "issue_date": "2026-05-28",
+  "due_date": "2026-06-27",
+  "currency": "USD",
+  "payment_status": "UNPAID",
+  "payment_method": "Not yet provided",
+  "notes": "Patient self-pay; financial counseling pending.",
+  "line_items": [
+    {
+      "item_code": "ROOM-WARD",
+      "description": "Ward bed (2 nights)",
+      "qty": 2,
+      "unit_price": 350.0,
+      "total": 700.0
+    },
+    {
+      "item_code": "PROC-APPEN",
+      "description": "Appendectomy (laparoscopic)",
+      "qty": 1,
+      "unit_price": 6500.0,
+      "total": 6500.0
+    },
+    {
+      "item_code": "PHARM-CEFAZ",
+      "description": "Cefazolin 1 g, 6 vials",
+      "qty": 6,
+      "unit_price": 8.0,
+      "total": 48.0
+    },
+    {
+      "item_code": "PHARM-ONDAN",
+      "description": "Ondansetron 4 mg, 10 tabs",
+      "qty": 10,
+      "unit_price": 1.2,
+      "total": 12.0
+    },
+    {
+      "item_code": "PHARM-ACETA",
+      "description": "Acetaminophen 500 mg, 20 tabs",
+      "qty": 20,
+      "unit_price": 0.2,
+      "total": 4.0
+    },
+    {
+      "item_code": "LAB-CBC",
+      "description": "Complete blood count",
+      "qty": 1,
+      "unit_price": 45.0,
+      "total": 45.0
+    },
+    {
+      "item_code": "PROF-SURG",
+      "description": "Surgeon fee",
+      "qty": 1,
+      "unit_price": 2200.0,
+      "total": 2200.0
+    }
+  ],
+  "patient_id": "P1013",
+  "patient_name": "Michael Thompson",
+  "subtotal": 9509.0,
+  "tax": 760.72,
+  "total_amount": 10269.72,
+  "language": "en",
+  "bill_title": "Hospital Bill — Statement of Charges",
+  "vendor_name": "St. Marian Regional Medical Center",
+  "labels": {
+    "bill_id": "Bill ID",
+    "patient_id": "Patient ID",
+    "patient_name": "Patient Name",
+    "issue_date": "Issue Date",
+    "due_date": "Due Date",
+    "currency": "Currency",
+    "item_code": "Code",
+    "description": "Description",
+    "qty": "Qty",
+    "unit_price": "Unit Price",
+    "total": "Total",
+    "subtotal": "Subtotal",
+    "tax": "Tax",
+    "total_due": "TOTAL DUE",
+    "payment_status": "Payment Status",
+    "payment_method": "Payment Method",
+    "notes": "Notes"
+  },
+  "payment_status_label": "UNPAID",
+  "footer": "This statement is auto-generated. Please remit payment by the due date or contact the financial counseling office to arrange a payment plan.",
+  "line_items_en": [
+    {
+      "item_code": "ROOM-WARD",
+      "description": "Ward bed (2 nights)",
+      "qty": 2,
+      "unit_price": 350.0,
+      "total": 700.0
+    },
+    {
+      "item_code": "PROC-APPEN",
+      "description": "Appendectomy (laparoscopic)",
+      "qty": 1,
+      "unit_price": 6500.0,
+      "total": 6500.0
+    },
+    {
+      "item_code": "PHARM-CEFAZ",
+      "description": "Cefazolin 1 g, 6 vials",
+      "qty": 6,
+      "unit_price": 8.0,
+      "total": 48.0
+    },
+    {
+      "item_code": "PHARM-ONDAN",
+      "description": "Ondansetron 4 mg, 10 tabs",
+      "qty": 10,
+      "unit_price": 1.2,
+      "total": 12.0
+    },
+    {
+      "item_code": "PHARM-ACETA",
+      "description": "Acetaminophen 500 mg, 20 tabs",
+      "qty": 20,
+      "unit_price": 0.2,
+      "total": 4.0
+    },
+    {
+      "item_code": "LAB-CBC",
+      "description": "Complete blood count",
+      "qty": 1,
+      "unit_price": 45.0,
+      "total": 45.0
+    },
+    {
+      "item_code": "PROF-SURG",
+      "description": "Surgeon fee",
+      "qty": 1,
+      "unit_price": 2200.0,
+      "total": 2200.0
+    }
+  ]
+}

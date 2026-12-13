@@ -1,0 +1,111 @@
+{
+  "bill_id": "INV-2026-1005",
+  "patient_id": "P1005",
+  "patient_name": "Emily Carter",
+  "currency": "USD",
+  "issue_date": "2026-05-23",
+  "due_date": "2026-06-22",
+  "line_items": [
+    {
+      "item_code": "ED-VISIT-001",
+      "description": "ED visit (asthma)",
+      "qty": 1,
+      "unit_price": 850.0,
+      "total": 850.0
+    },
+    {
+      "item_code": "RESP-NEB",
+      "description": "Nebulizer treatment x3",
+      "qty": 3,
+      "unit_price": 60.0,
+      "total": 180.0
+    },
+    {
+      "item_code": "PHARM-ALBUTEROL",
+      "description": "Albuterol HFA inhaler",
+      "qty": 1,
+      "unit_price": 45.0,
+      "total": 45.0
+    },
+    {
+      "item_code": "PHARM-FLUTI",
+      "description": "Fluticasone HFA 110 mcg",
+      "qty": 1,
+      "unit_price": 75.0,
+      "total": 75.0
+    },
+    {
+      "item_code": "PROF-MD",
+      "description": "Attending physician fee",
+      "qty": 1,
+      "unit_price": 350.0,
+      "total": 350.0
+    }
+  ],
+  "subtotal": 1500.0,
+  "tax": 120.0,
+  "total_amount": 1620.0,
+  "payment_status": "PAID",
+  "payment_method": "Insurance + Patient",
+  "vendor_name": "St. Marian Regional Medical Center",
+  "language": "en",
+  "bill_title": "Hospital Bill — Statement of Charges",
+  "labels": {
+    "bill_id": "Bill ID",
+    "patient_id": "Patient ID",
+    "patient_name": "Patient Name",
+    "issue_date": "Issue Date",
+    "due_date": "Due Date",
+    "currency": "Currency",
+    "item_code": "Code",
+    "description": "Description",
+    "qty": "Qty",
+    "unit_price": "Unit Price",
+    "total": "Total",
+    "subtotal": "Subtotal",
+    "tax": "Tax",
+    "total_due": "TOTAL DUE",
+    "payment_status": "Payment Status",
+    "payment_method": "Payment Method",
+    "notes": "Notes"
+  },
+  "payment_status_label": "PAID",
+  "footer": "Thank you for your payment. This receipt confirms the above charges have been settled in full. Retain this document for your records.",
+  "line_items_en": [
+    {
+      "item_code": "ED-VISIT-001",
+      "description": "ED visit (asthma)",
+      "qty": 1,
+      "unit_price": 850.0,
+      "total": 850.0
+    },
+    {
+      "item_code": "RESP-NEB",
+      "description": "Nebulizer treatment x3",
+      "qty": 3,
+      "unit_price": 60.0,
+      "total": 180.0
+    },
+    {
+      "item_code": "PHARM-ALBUTEROL",
+      "description": "Albuterol HFA inhaler",
+      "qty": 1,
+      "unit_price": 45.0,
+      "total": 45.0
+    },
+    {
+      "item_code": "PHARM-FLUTI",
+      "description": "Fluticasone HFA 110 mcg",
+      "qty": 1,
+      "unit_price": 75.0,
+      "total": 75.0
+    },
+    {
+      "item_code": "PROF-MD",
+      "description": "Attending physician fee",
+      "qty": 1,
+      "unit_price": 350.0,
+      "total": 350.0
+    }
+  ]
+}

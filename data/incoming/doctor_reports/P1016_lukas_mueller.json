@@ -1,0 +1,52 @@
+{
+  "patient_id": "P1016",
+  "patient_name": "Lukas Müller",
+  "dob": "1978-04-05",
+  "age": 47,
+  "sex": "M",
+  "gender": "Männlich",
+  "address": "Hauptstraße 12, 50667 Köln",
+  "admission_date": "2026-05-23",
+  "discharge_date": "2026-05-27",
+  "ward": "3B",
+  "bed_no": "17",
+  "service_line": "Allgemeinmedizin",
+  "attending_physician": "Dr. Hannah Vogel, MD",
+  "consulting_doctors": ["Dr. Vogel (Allgemeinmedizin)", "Dr. Bauer (Pneumologie)"],
+  "language": "de",
+  "discharge_ok": true,
+  "discharge_diagnosis": [
+    "Ambulant erworbene Pneumonie (J18.9)"
+  ],
+  "allergies": [
+    "Penicillin"
+  ],
+  "medications": [
+    {
+      "sl_no": 1,
+      "name": "Amoxicillin",
+      "strength": "500 mg",
+      "dosage": "1 Tablette",
+      "frequency": "TID",
+      "route": "ORAL",
+      "period": "7 Tage",
+      "remarks": "Vollständige Kur",
+      "total_quantity": "21"
+    },
+    {
+      "sl_no": 2,
+      "name": "Paracetamol",
+      "strength": "500 mg",
+      "dosage": "1 Tablette",
+      "frequency": "q6h PRN",
+      "route": "ORAL",
+      "period": "5 Tage",
+      "remarks": "Bei Fieber",
+      "total_quantity": "20"
+    }
+  ],
+  "abnormal_labs": [],
+  "follow_up_appointment": "Hausarzt-Kontrolle am 2026-06-10 bei Dr. Vogel",
+  "discharge_instructions": "Antibiotika-Kur vollständig einnehmen. Viel trinken und ausruhen. Bei hohem Fieber, Atemnot oder Brustschmerzen die Notaufnahme aufsuchen.",
+  "raw_text": "ST. MARIAN REGIONALES MEDIZINISCHES ZENTRUM\nENTLASSUNGSBERICHT\n\nSprache der Akte: Deutsch\nDiagnose: Ambulant erworbene Pneumonie (J18.9).\nDer Patient wurde mit Amoxicillin und Paracetamol entlassen. Eine Hausarzt-Kontrolle ist für den 2026-06-10 vorgesehen. Die Antibiotika-Kur ist vollständig einzunehmen."
+}

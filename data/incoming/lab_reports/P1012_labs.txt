@@ -1,0 +1,31 @@
+================================================================
+RIVERSIDE DIAGNOSTIC LAB  —  LABORATORY REPORT
+================================================================
+
+Performing Lab:       Riverside Diagnostic Lab
+Accreditation:        CAP / CLIA #19D4407752
+Patient ID:           P1012
+Patient Name:         David Chen
+Date of Birth:        1992-06-03
+Sex:                  Male
+Ordering Physician:   Dr. Nina Okonkwo, MD
+Specimen Collected:   2026-05-23
+Reported:             2026-05-24
+Report Language:      English
+
+----------------------------------------------------------------
+LABORATORY RESULTS
+----------------------------------------------------------------
+Test              | Result            | Reference Range  | Flag
+Urine Nitrites    | Positive          | Negative         | HIGH
+Urine Leukocytes  | 3+                | Negative         | HIGH
+Urine Culture     | E. coli >100k CFU | No growth        | HIGH
+
+----------------------------------------------------------------
+ABNORMAL LAB FINDINGS
+----------------------------------------------------------------
+- Urinalysis: positive nitrites — Action: antibiotic course completed.
+
+================================================================
+End of Laboratory Report — Riverside Diagnostic Lab
+================================================================

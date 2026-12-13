@@ -1,0 +1,33 @@
+================================================================
+HERITAGE CLINICAL LABORATORIES  —  LABORATORY REPORT
+================================================================
+
+Performing Lab:       Heritage Clinical Laboratories
+Accreditation:        CAP / CLIA #38D5519064
+Patient ID:           P1018
+Patient Name:         Robert Anderson
+Date of Birth:        1970-05-12
+Sex:                  Male
+Ordering Physician:   Dr. Laura Bennett, MD
+Specimen Collected:   2026-05-27
+Reported:             2026-05-28
+Report Language:      English
+
+----------------------------------------------------------------
+LABORATORY RESULTS
+----------------------------------------------------------------
+Test             | Result | Units | Reference Range | Flag
+HbA1c            | 7.1    | %     | 4.0 - 5.6       | HIGH
+LDL Cholesterol  | 128    | mg/dL | < 100           | HIGH
+Fasting Glucose  | 126    | mg/dL | 70 - 99         | HIGH
+Creatinine       | 1.0    | mg/dL | 0.6 - 1.1       | NORMAL
+
+----------------------------------------------------------------
+ABNORMAL LAB FINDINGS
+----------------------------------------------------------------
+HbA1c 7.1 % - Action: continue Metformin, recheck in 3 months
+LDL 128 mg/dL - Action: continue statin, recheck lipid panel in 6 weeks
+
+================================================================
+End of Laboratory Report — Heritage Clinical Laboratories
+================================================================

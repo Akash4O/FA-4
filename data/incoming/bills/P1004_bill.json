@@ -1,0 +1,125 @@
+{
+  "bill_id": "INV-2026-1004",
+  "patient_id": "P1004",
+  "patient_name": "Raj Kumar",
+  "currency": "USD",
+  "issue_date": "2026-05-23",
+  "due_date": "2026-06-22",
+  "line_items": [
+    {
+      "item_code": "ROOM-WARD-001",
+      "description": "Ward bed (3 nights)",
+      "qty": 3,
+      "unit_price": 350.0,
+      "total": 1050.0
+    },
+    {
+      "item_code": "PHARM-AMOX-CL",
+      "description": "Amoxicillin-Clavulanate 875/125, 14 tabs",
+      "qty": 14,
+      "unit_price": 1.2,
+      "total": 16.8
+    },
+    {
+      "item_code": "PHARM-ACETA",
+      "description": "Acetaminophen 500 mg, 30 tabs",
+      "qty": 30,
+      "unit_price": 0.2,
+      "total": 6.0
+    },
+    {
+      "item_code": "LAB-CBC",
+      "description": "Complete blood count",
+      "qty": 2,
+      "unit_price": 45.0,
+      "total": 90.0
+    },
+    {
+      "item_code": "IMG-CXR",
+      "description": "Chest X-Ray",
+      "qty": 1,
+      "unit_price": 220.0,
+      "total": 220.0
+    },
+    {
+      "item_code": "PROF-MD",
+      "description": "Attending physician fee",
+      "qty": 1,
+      "unit_price": 600.0,
+      "total": 600.0
+    }
+  ],
+  "subtotal": 1982.8,
+  "tax": 158.62,
+  "total_amount": 2141.42,
+  "payment_status": "PAID",
+  "payment_method": "Insurance",
+  "vendor_name": "St. Marian Regional Medical Center",
+  "language": "en",
+  "bill_title": "Hospital Bill — Statement of Charges",
+  "labels": {
+    "bill_id": "Bill ID",
+    "patient_id": "Patient ID",
+    "patient_name": "Patient Name",
+    "issue_date": "Issue Date",
+    "due_date": "Due Date",
+    "currency": "Currency",
+    "item_code": "Code",
+    "description": "Description",
+    "qty": "Qty",
+    "unit_price": "Unit Price",
+    "total": "Total",
+    "subtotal": "Subtotal",
+    "tax": "Tax",
+    "total_due": "TOTAL DUE",
+    "payment_status": "Payment Status",
+    "payment_method": "Payment Method",
+    "notes": "Notes"
+  },
+  "payment_status_label": "PAID",
+  "footer": "Thank you for your payment. This receipt confirms the above charges have been settled in full. Retain this document for your records.",
+  "line_items_en": [
+    {
+      "item_code": "ROOM-WARD-001",
+      "description": "Ward bed (3 nights)",
+      "qty": 3,
+      "unit_price": 350.0,
+      "total": 1050.0
+    },
+    {
+      "item_code": "PHARM-AMOX-CL",
+      "description": "Amoxicillin-Clavulanate 875/125, 14 tabs",
+      "qty": 14,
+      "unit_price": 1.2,
+      "total": 16.8
+    },
+    {
+      "item_code": "PHARM-ACETA",
+      "description": "Acetaminophen 500 mg, 30 tabs",
+      "qty": 30,
+      "unit_price": 0.2,
+      "total": 6.0
+    },
+    {
+      "item_code": "LAB-CBC",
+      "description": "Complete blood count",
+      "qty": 2,
+      "unit_price": 45.0,
+      "total": 90.0
+    },
+    {
+      "item_code": "IMG-CXR",
+      "description": "Chest X-Ray",
+      "qty": 1,
+      "unit_price": 220.0,
+      "total": 220.0
+    },
+    {
+      "item_code": "PROF-MD",
+      "description": "Attending physician fee",
+      "qty": 1,
+      "unit_price": 600.0,
+      "total": 600.0
+    }
+  ]
+}

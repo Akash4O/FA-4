@@ -1,0 +1,72 @@
+================================================================
+CENTRO MEDICO REGIONAL ST. MARIAN  —  RESUMEN DE ALTA
+================================================================
+
+ID del Paciente:      P1002
+Nombre:               Carlos Mendez
+Fecha de Nacimiento:  1955-09-21
+Sexo:                 Masculino
+Género:               Masculino
+Edad:                 70
+Dirección:            Av. del Sol 250, Springfield, IL 62704
+Fecha de Ingreso:     2026-05-15
+Fecha de Alta:        2026-05-22
+Sala:                 3A
+Cama:                 7
+Línea de Servicio:    Medicina General
+Médico Tratante:      Dra. Sofia Ramirez, MD
+Médicos Consultores:  Dr. Hernandez (Cardiología); Dra. Ramirez (Medicina General)
+Idioma del Registro:  Español
+Alta Aprobada:        SÍ
+
+----------------------------------------------------------------
+DIAGNÓSTICO DE ALTA
+
+1. Insuficiencia Cardíaca Congestiva (ICC) — CIE-10: I50.9
+2. Hipertensión arterial (HTA)             — CIE-10: I10
+
+----------------------------------------------------------------
+ALERGIAS
+----------------------------------------------------------------
+- Penicilina (urticaria documentada)
+
+----------------------------------------------------------------
+RECETAS DE ALTA
+----------------------------------------------------------------
+Sl.No | Nombre Medicamento | Concentración | Dosis | Frecuencia | Vía | Periodo | Observaciones | Cantidad
+1 | Furosemida | 40 mg | 1 tableta | QD | ORAL | 30 días | En ayunas | 30
+2 | Lisinopril | 5 mg | 1 tableta | QD | ORAL | 30 días | - | 30
+3 | Metoprolol | 25 mg | 1 tableta | QD | ORAL | 30 días | - | 30
+4 | Aspirina | 81 mg | 1 tableta | QD | ORAL | 30 días | - | 30
+----------------------------------------------------------------
+Sl.No | Nombre Medicamento | Concentración | Dosis | Frecuencia | Vía | Periodo | Observaciones | Cantidad
+1 | Furosemida | 40 mg | 1 tableta | QD | ORAL | 30 días | En ayunas | 30
+2 | Lisinopril | 5 mg | 1 tableta | QD | ORAL | 30 días | - | 30
+3 | Metoprolol | 25 mg | 1 tableta | QD | ORAL | 30 días | - | 30
+4 | Aspirina | 81 mg | 1 tableta | QD | ORAL | 30 días | - | 30
+----------------------------------------------------------------
+Sl.No  Nombre Medicamento  Concentración  Dosis      Frecuencia  Vía   Periodo   Observaciones        Cantidad
+1  Furosemida     40 mg   1 tableta  QD    ORAL  30 días  En ayunas            30
+2  Lisinopril     5 mg    1 tableta  QD    ORAL  30 días  -                    30
+3  Metoprolol     25 mg   1 tableta  QD    ORAL  30 días  -                    30
+4  Aspirina       81 mg   1 tableta  QD    ORAL  30 días  -                    30
+
+
+
+----------------------------------------------------------------
+CITA DE SEGUIMIENTO
+----------------------------------------------------------------
+- Cardiología el 2026-06-05 con la Dra. Ramirez.
+- Control con médico de cabecera el 2026-05-29.
+
+----------------------------------------------------------------
+INSTRUCCIONES DE ALTA
+----------------------------------------------------------------
+- Restricción de sal (< 2 g/día) y de líquidos (< 1.5 L/día).
+- Pesarse a diario, reportar aumento de peso > 1 kg en un día.
+- Acudir a urgencias por disnea severa, dolor torácico o edema súbito.
+- Consejería farmacéutica completada para todos los medicamentos.
+
+================================================================
+Fin del Documento — generado 2026-05-22 11:08 IST
+================================================================

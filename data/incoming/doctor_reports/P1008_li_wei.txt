@@ -1,0 +1,62 @@
+================================================================
+ST. MARIAN REGIONAL MEDICAL CENTER  —  DISCHARGE SUMMARY
+================================================================
+
+Patient ID:           P1008
+Patient Name:         Li Wei
+Date of Birth:        1975-12-30
+Sex:                  Male
+Gender:               Male
+Age:                  50
+Address:              57 Cedar Court, Springfield, IL 62704
+Admission Date:       2026-05-21
+Discharge Date:       2026-05-24
+Ward:                 2A
+Bed No.:              9
+Service Line:         General Medicine
+Attending Physician:  Dr. Karen Wright, MD
+Consulting Doctors:   Dr. Lin (Pulmonology); Dr. Wright (Primary Care)
+Language of Record:   English
+Discharge OK:         YES
+
+----------------------------------------------------------------
+DISCHARGE DIAGNOSIS
+
+1. Acute Bronchitis — ICD-10: J20.9
+
+----------------------------------------------------------------
+ALLERGIES
+----------------------------------------------------------------
+- No known drug allergies (NKDA)
+
+----------------------------------------------------------------
+DISCHARGE PRESCRIPTIONS
+----------------------------------------------------------------
+Sl.No | Medicine Name | Strength | Dosage | Frequency | Route | Period | Remarks | Total Qty
+1 | Azithromycin | 500 mg | 1 tablet | QD | ORAL | 3 days | Complete course | 3
+2 | Albuterol HFA | 90 mcg | 2 puffs | q4h PRN | INHALATION | 30 days | PRN wheeze | 1 inhaler
+----------------------------------------------------------------
+Sl.No | Medicine Name | Strength | Dosage | Frequency | Route | Period | Remarks | Total Qty
+1 | Azithromycin | 500 mg | 1 tablet | QD | ORAL | 3 days | Complete course | 3
+2 | Albuterol HFA | 90 mcg | 2 puffs | q4h PRN | INHALATION | 30 days | PRN wheeze | 1 inhaler
+----------------------------------------------------------------
+Sl.No  Medicine Name       Strength  Dosage     Frequency  Route  Period    Remarks              Total Qty
+1  Azithromycin   500 mg  1 tablet  QD         ORAL        3 days   Complete course  3
+2  Albuterol HFA  90 mcg  2 puffs   q4h PRN    INHALATION  30 days  PRN wheeze       1 inhaler
+
+
+
+----------------------------------------------------------------
+FOLLOW-UP APPOINTMENT
+----------------------------------------------------------------
+*** NOT DOCUMENTED ***
+
+----------------------------------------------------------------
+DISCHARGE INSTRUCTIONS
+----------------------------------------------------------------
+- Rest, hydrate, avoid smoke exposure.
+- Return to ED for SOB, high fever, or hemoptysis.
+
+================================================================
+End of Document — generated 2026-05-24 13:20 IST
+================================================================

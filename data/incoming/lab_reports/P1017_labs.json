@@ -1,0 +1,25 @@
+{
+  "patient_id": "P1017",
+  "patient_name": "Camille Laurent",
+  "dob": "1983-09-23",
+  "sex": "F",
+  "service_line": "Médecine Générale",
+  "performing_lab": "Laboratoire d'Analyses Léman",
+  "lab_accreditation": "ISO 15189 / Réf. #FR-72660",
+  "attending_physician": "Dr. Antoine Moreau, MD",
+  "specimen_collected": "2026-05-25",
+  "reported": "2026-05-27",
+  "language": "fr",
+  "report_language_label": "Français",
+  "report_title": "Rapport de Laboratoire",
+  "related_diagnosis": "Pyélonéphrite aiguë (N10)",
+  "lab_results": [
+    {"analyse": "Leucocytes", "resultat": "10.4", "unite": "x10^9/L", "valeurs_de_reference": "4.0 - 11.0", "interpretation": "NORMAL"},
+    {"analyse": "CRP", "resultat": "55", "unite": "mg/L", "valeurs_de_reference": "< 5", "interpretation": "ÉLEVÉ"},
+    {"analyse": "Créatinine", "resultat": "0.9", "unite": "mg/dL", "valeurs_de_reference": "0.6 - 1.1", "interpretation": "NORMAL"},
+    {"analyse": "ECBU", "resultat": "E. coli > 100k UFC", "unite": "", "valeurs_de_reference": "Absence", "interpretation": "ÉLEVÉ"}
+  ],
+  "abnormal_labs": [],
+  "commentaire": "Aucun résultat anormal en attente ne nécessite d'action documentée.",
+  "raw_text": "CENTRE MÉDICAL RÉGIONAL ST. MARIAN\nRAPPORT DE LABORATOIRE — Laboratoire d'Analyses Léman\n\nLangue du rapport: Français\nDiagnostic associé: Pyélonéphrite aiguë (N10).\nLe bilan biologique a été examiné. La CRP est élevée, en cohérence avec la pyélonéphrite, et l'ECBU confirme une infection à E. coli traitée. Aucun résultat anormal en attente ne nécessite d'action documentée."
+}

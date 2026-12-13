@@ -1,0 +1,126 @@
+{
+  "bill_id": "BILL-2026-1016",
+  "issue_date": "2026-05-27",
+  "due_date": "2026-06-26",
+  "currency": "EUR",
+  "payment_status": "PAID",
+  "payment_method": "Versicherung + Zuzahlung",
+  "notes": null,
+  "line_items": [
+    {
+      "item_code": "ROOM-WARD",
+      "description": "Stationsbett (4 Nächte)",
+      "qty": 4,
+      "unit_price": 350.0,
+      "total": 1400.0
+    },
+    {
+      "item_code": "PHARM-AMOX",
+      "description": "Amoxicillin 500 mg, 21 Kapseln",
+      "qty": 21,
+      "unit_price": 0.5,
+      "total": 10.5
+    },
+    {
+      "item_code": "PHARM-PARA",
+      "description": "Paracetamol 500 mg, 20 Tabletten",
+      "qty": 20,
+      "unit_price": 0.15,
+      "total": 3.0
+    },
+    {
+      "item_code": "RAD-CXR",
+      "description": "Röntgen-Thorax",
+      "qty": 1,
+      "unit_price": 220.0,
+      "total": 220.0
+    },
+    {
+      "item_code": "LAB-CBC",
+      "description": "Großes Blutbild",
+      "qty": 1,
+      "unit_price": 45.0,
+      "total": 45.0
+    },
+    {
+      "item_code": "PROF-MD",
+      "description": "Honorar des behandelnden Arztes",
+      "qty": 1,
+      "unit_price": 600.0,
+      "total": 600.0
+    }
+  ],
+  "patient_id": "P1016",
+  "patient_name": "Lukas Müller",
+  "subtotal": 2278.5,
+  "tax": 182.28,
+  "total_amount": 2460.78,
+  "language": "de",
+  "bill_title": "Krankenhausrechnung — Leistungsaufstellung",
+  "vendor_name": "St. Marian Regionales Medizinisches Zentrum",
+  "labels": {
+    "bill_id": "Rechnungsnr.",
+    "patient_id": "Patienten-ID",
+    "patient_name": "Name",
+    "issue_date": "Ausstellungsdatum",
+    "due_date": "Fälligkeitsdatum",
+    "currency": "Währung",
+    "item_code": "Code",
+    "description": "Beschreibung",
+    "qty": "Menge",
+    "unit_price": "Einzelpreis",
+    "total": "Gesamt",
+    "subtotal": "Zwischensumme",
+    "tax": "Steuer",
+    "total_due": "GESAMTBETRAG",
+    "payment_status": "Zahlungsstatus",
+    "payment_method": "Zahlungsart",
+    "notes": "Anmerkungen"
+  },
+  "payment_status_label": "BEZAHLT",
+  "footer": "Vielen Dank für Ihre Zahlung. Diese Quittung bestätigt, dass die oben genannten Beträge vollständig beglichen wurden. Bewahren Sie dieses Dokument für Ihre Unterlagen auf.",
+  "line_items_en": [
+    {
+      "item_code": "ROOM-WARD",
+      "description": "Ward bed (4 nights)",
+      "qty": 4,
+      "unit_price": 350.0,
+      "total": 1400.0
+    },
+    {
+      "item_code": "PHARM-AMOX",
+      "description": "Amoxicillin 500 mg, 21 caps",
+      "qty": 21,
+      "unit_price": 0.5,
+      "total": 10.5
+    },
+    {
+      "item_code": "PHARM-PARA",
+      "description": "Paracetamol 500 mg, 20 tabs",
+      "qty": 20,
+      "unit_price": 0.15,
+      "total": 3.0
+    },
+    {
+      "item_code": "RAD-CXR",
+      "description": "Chest X-Ray",
+      "qty": 1,
+      "unit_price": 220.0,
+      "total": 220.0
+    },
+    {
+      "item_code": "LAB-CBC",
+      "description": "Complete blood count",
+      "qty": 1,
+      "unit_price": 45.0,
+      "total": 45.0
+    },
+    {
+      "item_code": "PROF-MD",
+      "description": "Attending physician fee",
+      "qty": 1,
+      "unit_price": 600.0,
+      "total": 600.0
+    }
+  ]
+}

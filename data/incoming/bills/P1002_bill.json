@@ -1,0 +1,153 @@
+{
+  "bill_id": "INV-2026-1002",
+  "patient_id": "P1002",
+  "patient_name": "Carlos Mendez",
+  "currency": "USD",
+  "issue_date": "2026-05-22",
+  "due_date": "2026-06-21",
+  "line_items": [
+    {
+      "item_code": "ROOM-CCU-001",
+      "description": "Cama UCC (3 noches)",
+      "qty": 3,
+      "unit_price": 950.0,
+      "total": 2850.0
+    },
+    {
+      "item_code": "ROOM-WARD-001",
+      "description": "Cama de sala general (4 noches)",
+      "qty": 4,
+      "unit_price": 350.0,
+      "total": 1400.0
+    },
+    {
+      "item_code": "PHARM-FUROSEMIDE",
+      "description": "Furosemide 40 mg, 30 comprimidos",
+      "qty": 30,
+      "unit_price": 0.3,
+      "total": 9.0
+    },
+    {
+      "item_code": "PHARM-LISINOPRIL",
+      "description": "Lisinopril 5 mg, 30 comprimidos",
+      "qty": 30,
+      "unit_price": 0.6,
+      "total": 18.0
+    },
+    {
+      "item_code": "PHARM-METOPROLOL",
+      "description": "Metoprolol 25 mg, 30 comprimidos",
+      "qty": 30,
+      "unit_price": 0.55,
+      "total": 16.5
+    },
+    {
+      "item_code": "LAB-BNP",
+      "description": "BNP laboratorio",
+      "qty": 2,
+      "unit_price": 110.0,
+      "total": 220.0
+    },
+    {
+      "item_code": "IMG-ECHO",
+      "description": "Ecocardiograma",
+      "qty": 1,
+      "unit_price": 850.0,
+      "total": 850.0
+    },
+    {
+      "item_code": "PROF-CARDIO",
+      "description": "Honorarios del cardiólogo",
+      "qty": 1,
+      "unit_price": 1200.0,
+      "total": 1200.0
+    }
+  ],
+  "subtotal": 6563.5,
+  "tax": 525.08,
+  "total_amount": 7088.58,
+  "payment_status": "PAID",
+  "payment_method": "Seguro",
+  "vendor_name": "Centro Medico Regional St. Marian",
+  "language": "es",
+  "bill_title": "Factura Hospitalaria — Estado de Cargos",
+  "labels": {
+    "bill_id": "ID de Factura",
+    "patient_id": "ID del Paciente",
+    "patient_name": "Nombre",
+    "issue_date": "Fecha de Emisión",
+    "due_date": "Fecha de Vencimiento",
+    "currency": "Moneda",
+    "item_code": "Código",
+    "description": "Descripción",
+    "qty": "Cant.",
+    "unit_price": "Precio Unit.",
+    "total": "Total",
+    "subtotal": "Subtotal",
+    "tax": "Impuesto",
+    "total_due": "TOTAL A PAGAR",
+    "payment_status": "Estado de Pago",
+    "payment_method": "Método de Pago",
+    "notes": "Notas"
+  },
+  "payment_status_label": "PAGADO",
+  "footer": "Gracias por su pago. Este recibo confirma que los cargos anteriores han sido liquidados en su totalidad. Conserve este documento para sus registros.",
+  "line_items_en": [
+    {
+      "item_code": "ROOM-CCU-001",
+      "description": "CCU bed (3 nights)",
+      "qty": 3,
+      "unit_price": 950.0,
+      "total": 2850.0
+    },
+    {
+      "item_code": "ROOM-WARD-001",
+      "description": "Ward bed (4 nights)",
+      "qty": 4,
+      "unit_price": 350.0,
+      "total": 1400.0
+    },
+    {
+      "item_code": "PHARM-FUROSEMIDE",
+      "description": "Furosemide 40 mg, 30 tabs",
+      "qty": 30,
+      "unit_price": 0.3,
+      "total": 9.0
+    },
+    {
+      "item_code": "PHARM-LISINOPRIL",
+      "description": "Lisinopril 5 mg, 30 tabs",
+      "qty": 30,
+      "unit_price": 0.6,
+      "total": 18.0
+    },
+    {
+      "item_code": "PHARM-METOPROLOL",
+      "description": "Metoprolol 25 mg, 30 tabs",
+      "qty": 30,
+      "unit_price": 0.55,
+      "total": 16.5
+    },
+    {
+      "item_code": "LAB-BNP",
+      "description": "BNP lab",
+      "qty": 2,
+      "unit_price": 110.0,
+      "total": 220.0
+    },
+    {
+      "item_code": "IMG-ECHO",
+      "description": "Echocardiogram",
+      "qty": 1,
+      "unit_price": 850.0,
+      "total": 850.0
+    },
+    {
+      "item_code": "PROF-CARDIO",
+      "description": "Cardiologist fee",
+      "qty": 1,
+      "unit_price": 1200.0,
+      "total": 1200.0
+    }
+  ]
+}

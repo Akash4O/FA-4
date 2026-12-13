@@ -1,0 +1,33 @@
+================================================================
+BLUERIDGE PATHOLOGY SERVICES  —  LABORATORY REPORT
+================================================================
+
+Performing Lab:       BlueRidge Pathology Services
+Accreditation:        CAP / CLIA #11D9930187
+Patient ID:           P1004
+Patient Name:         Raj Kumar
+Date of Birth:        1981-07-29
+Sex:                  Male
+Ordering Physician:   Dr. Mark Thompson, MD
+Specimen Collected:   2026-05-22
+Reported:             2026-05-23
+Report Language:      English
+
+----------------------------------------------------------------
+LABORATORY RESULTS
+----------------------------------------------------------------
+Test             | Result | Units    | Reference Range | Flag
+WBC (admission)  | 14.2   | x10^9/L  | 4.0 - 11.0      | HIGH
+WBC (discharge)  | 9.1    | x10^9/L  | 4.0 - 11.0      | NORMAL
+CRP (admission)  | 86     | mg/L     | < 5             | HIGH
+CRP (discharge)  | 18     | mg/L     | < 5             | HIGH
+
+----------------------------------------------------------------
+ABNORMAL LAB FINDINGS
+----------------------------------------------------------------
+- WBC 14.2 x10^9/L on admission — trending down to 9.1 at discharge.
+- CRP 86 mg/L on admission     — trending down to 18 at discharge.
+
+================================================================
+End of Laboratory Report — BlueRidge Pathology Services
+================================================================

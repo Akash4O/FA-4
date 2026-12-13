@@ -1,0 +1,14 @@
+name: clinical_discharge_auditor
+entry_point: extract
+nodes:
+  - extract
+  - normalize
+  - validate_completeness
+  - validate_ehr
+  - report
+edges:
+  - [extract, normalize]
+  - [normalize, validate_completeness]
+  - [validate_completeness, validate_ehr]
+  - [validate_ehr, report]
+  - [report, END]

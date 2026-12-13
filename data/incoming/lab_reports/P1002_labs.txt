@@ -1,0 +1,33 @@
+================================================================
+LABORATORIO CLÍNICO VIDA SANA  —  INFORME DE LABORATORIO
+================================================================
+
+Laboratorio:          Laboratorio Clínico Vida Sana
+Acreditación:         ISO 15189 / Reg. #ES-77120
+ID del Paciente:      P1002
+Nombre:               Carlos Mendez
+Fecha de Nacimiento:  1955-09-21
+Sexo:                 Masculino
+Médico Solicitante:   Dra. Sofia Ramirez, MD
+Muestra Tomada:       2026-05-21
+Informado:            2026-05-22
+Idioma del Informe:   Español
+
+----------------------------------------------------------------
+PANEL DE LABORATORIO
+----------------------------------------------------------------
+Prueba           | Resultado | Unidades | Rango de Referencia | Indicador
+BNP              | 612       | pg/mL    | < 100               | ALTO
+Sodio            | 134       | mmol/L   | 135 - 145           | BAJO
+Potasio          | 4.1       | mmol/L   | 3.5 - 5.1           | NORMAL
+Creatinina       | 1.0       | mg/dL    | 0.7 - 1.3           | NORMAL
+
+----------------------------------------------------------------
+RESULTADOS DE LABORATORIO ANORMALES
+----------------------------------------------------------------
+- BNP 612 pg/mL — Acción: continuar diuréticos, control en 2 semanas.
+- Sodio 134 mmol/L — Acción: monitoreo ambulatorio, control en 1 semana.
+
+================================================================
+Fin del Informe de Laboratorio — Laboratorio Clínico Vida Sana
+================================================================
