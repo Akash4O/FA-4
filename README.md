@@ -55,6 +55,7 @@ python -m unittest discover -s tests -v
 ## Included workflow
 
 - Treats `data/incoming/` as the simulated mailbox; patient files are grouped under `doctor_reports/`, `lab_reports/`, and `bills/`.
+- Presents the Streamlit review flow in an Infosys-inspired blue enterprise theme, with clear risk, evidence, review, audit, and report-download sections.
 - Reads text, JSON, PDF, DOCX, and image OCR sidecars. Images without sidecars use local Tesseract when installed, otherwise the configured GPT-5.4-mini gateway vision endpoint.
 - Normalizes configured abbreviations, translates non-English documents through the gateway, and flags unavailable/low-confidence translation for review. Translation requests time out after 30 seconds without automatic retries so an unreachable gateway does not stall the review workflow.
 - Validates required clinical fields, prescription details, pathway medicines, and follow-up requirements against `configs/rules.yaml` and the mock EHR.
