@@ -55,12 +55,13 @@ python -m unittest discover -s tests -v
 ## Included workflow
 
 - Treats `data/incoming/` as the simulated mailbox; patient files are grouped under `doctor_reports/`, `lab_reports/`, and `bills/`.
-- Presents the Streamlit review flow in an Infosys-inspired blue enterprise theme, with clear risk, evidence, review, audit, and report-download sections.
+- Presents the Streamlit review flow in an Infosys-inspired blue enterprise theme, with separate HITL Review, Feedback, Audit trail, Patient summary, and Clinical Q&A sections.
 - Reads text, JSON, PDF, DOCX, and image OCR sidecars. Images without sidecars use local Tesseract when installed, otherwise the configured GPT-5.4-mini gateway vision endpoint.
 - Normalizes configured abbreviations, translates non-English documents through the gateway, and flags unavailable/low-confidence translation for review. Translation requests time out after 30 seconds without automatic retries so an unreachable gateway does not stall the review workflow.
 - Validates required clinical fields, prescription details, pathway medicines, and follow-up requirements against `configs/rules.yaml` and the mock EHR.
-- Writes configured JSON, HTML, and PDF audit reports and patient summaries under `data/reports/<patient_id>/`. Summaries are only released for auto-approved records.
-- Saves clinician feedback to `data/reports/feedback.json`.
+- Writes configured JSON, HTML, and PDF audit reports and patient summaries under `data/reports/<patient_id>/`. Summaries are released only after automated approval or an eligible Medium-risk HITL approval.
+- Restricts manual approval to eligible Medium-risk cases with no hard guardrails or required gaps, settled bills when payment is required, and clinician discharge approval. HITL approval cannot override any release check; reviewer identity, rationale, decision, blockers, and corrections are audited in `data/reports/feedback.json`.
+- Keeps product feedback separate from clinical release decisions in the Feedback section while preserving existing feedback records.
 - Persists patient-specific vector collections in local Chroma, reranks retrieved chunks, and cites record filenames. The RAG assistant returns “I don't know” when relevance, groundedness, or safety is inadequate.
 - Rotates the workflow log at `data/reports/pipeline.log`; batch worker count and rotation settings are in `configs/rules.yaml`.
 - Includes the requested five-slide overview at `Discharge_Summary_Demo.pptx`.

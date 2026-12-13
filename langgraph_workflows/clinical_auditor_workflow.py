@@ -58,6 +58,7 @@ class WorkflowState(TypedDict, total=False):
     audit_report: dict[str, Any]
     summary: dict[str, Any]
     output_paths: dict[str, str]
+    human_review: dict[str, Any]
     tool_calls: Annotated[list[dict[str, Any]], operator.add]
 
 
@@ -503,9 +504,68 @@ def _report_node(state: WorkflowState) -> dict[str, Any]:
             "recommendations", {}
         ).get("medium", "Needs Review")
     required_gaps = find_required_gaps(state["discharge"], state["rules"])
-    paid = str(state.get("bill", {}).get("payment_status", "")).upper() in {"PAID", "SETTLED"}
-    auto_approved = risk_level == "Low" and not guarded and not required_gaps and paid and state["discharge"].get("discharge_ok")
-    release_status = "Approved for auto-release" if auto_approved else "Blocked — HITL review required"
+    business_rules = state["rules"].get("business_rules", {})
+    paid = str(state.get("bill", {}).get("payment_status", "")).upper() in {
+        "PAID",
+        "SETTLED",
+    }
+    discharge_ok = bool(state["discharge"].get("discharge_ok"))
+    require_paid = business_rules.get("bill_must_be_paid_before_release", True)
+    auto_approved = (
+        risk_level == "Low"
+        and not guarded
+        and not required_gaps
+        and (not require_paid or paid)
+        and discharge_ok
+    )
+    human_approval_blockers = []
+    if risk_level != "Medium":
+        human_approval_blockers.append("Manual approval is limited to Medium-risk cases.")
+    if guarded:
+        human_approval_blockers.append("One or more hard guardrails remain unresolved.")
+    if required_gaps:
+        human_approval_blockers.append("Required clinical or prescription fields are incomplete.")
+    if require_paid and not paid:
+        human_approval_blockers.append("The bill is not marked paid or settled.")
+    if not discharge_ok:
+        human_approval_blockers.append("The discharge has not been approved by the treating clinician.")
+    human_approval_eligible = not human_approval_blockers
+    review_input = state.get("human_review")
+    human_review_record = None
+    human_approved = False
+    if review_input is not None:
+        decision = str(review_input.get("decision", "")).casefold()
+        reviewer = str(review_input.get("reviewer", "")).strip()
+        notes = str(review_input.get("notes", "")).strip()
+        if decision not in {"approve", "request_changes", "escalate"}:
+            raise ValueError("HITL decision must be approve, request_changes, or escalate.")
+        if not reviewer or not notes:
+            raise ValueError("HITL review requires a reviewer name and review notes.")
+        if decision == "approve":
+            human_approved = human_approval_eligible
+            review_status = "approved" if human_approved else "approval_blocked"
+        elif decision == "request_changes":
+            auto_approved = False
+            review_status = "changes_requested"
+        else:
+            auto_approved = False
+            review_status = "escalated"
+        human_review_record = {
+            "decision": decision,
+            "reviewer": reviewer,
+            "notes": notes,
+            "status": review_status,
+            "approval_blockers": human_approval_blockers,
+        }
+    if human_approved:
+        recommendation = "Approved by clinician following HITL review."
+        release_status = "Approved by clinician (HITL)"
+    else:
+        release_status = (
+            "Approved for auto-release"
+            if auto_approved
+            else "Blocked — HITL review required"
+        )
     rules_path = state["project_root"] / "configs" / "rules.yaml"
     rules_version = hashlib.sha256(rules_path.read_bytes()).hexdigest()
     audit_report = {
@@ -518,6 +578,10 @@ def _report_node(state: WorkflowState) -> dict[str, Any]:
         "recommendation": recommendation,
         "release_status": release_status,
         "auto_approved": bool(auto_approved),
+        "human_approved": human_approved,
+        "human_approval_eligible": human_approval_eligible,
+        "human_approval_blockers": human_approval_blockers,
+        "human_review": human_review_record,
         "missing_clinical_information": missing_fields,
         "discrepancies": findings,
         "translation_confidence": state.get("translation_confidence", 0.0),
@@ -527,7 +591,14 @@ def _report_node(state: WorkflowState) -> dict[str, Any]:
         "translated_bill_text": state.get("bill", {}).get("raw_text", ""),
         "total_bill_amount": state.get("bill", {}).get("total_amount"),
         "payment_status": state.get("bill", {}).get("payment_status", "UNKNOWN"),
-        "audit_trail": state.get("tool_calls", []) + [
+        "audit_trail": state.get("tool_calls", []) + (
+            [{
+                "agent": "human_review",
+                **human_review_record,
+            }]
+            if human_review_record
+            else []
+        ) + [
             {
                 "agent": "discharge_summary_generation",
                 "tool": "clinical_insight_reporter",
@@ -591,6 +662,7 @@ def process_patient(
     project_root: Path,
     patient_id: str,
     corrections: dict[str, Any] | None = None,
+    human_review: dict[str, Any] | None = None,
 ) -> dict[str, Any]:
     load_environment()
     rules = load_rules(project_root)
@@ -603,6 +675,7 @@ def process_patient(
                 "patient_id": patient_id,
                 "rules": rules,
                 "corrections": corrections or {},
+                "human_review": human_review,
                 "tool_calls": [],
             }
         )

@@ -123,7 +123,10 @@ def write_reports(
             ],
         )
         paths["audit_pdf"] = str(audit_pdf)
-    if not audit_report.get("auto_approved"):
+    summary_approved = bool(
+        audit_report.get("auto_approved") or audit_report.get("human_approved")
+    )
+    if not summary_approved:
         for extension in ("json", "html", "pdf"):
             stale_summary = output_dir / f"discharge_summary.{extension}"
             if stale_summary.exists():

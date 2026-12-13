@@ -187,6 +187,35 @@ class ReportTests(unittest.TestCase):
                     document.pages[0].extract_text(),
                 )
 
+    def test_human_approved_case_gets_discharge_summary(self):
+        report = {
+            "risk_level": "Medium",
+            "risk_score": 4,
+            "recommendation": "Approved by clinician following HITL review.",
+            "release_status": "Approved by clinician (HITL)",
+            "auto_approved": False,
+            "human_approved": True,
+            "missing_clinical_information": [],
+            "discrepancies": [],
+            "translation_confidence": 1.0,
+            "total_bill_amount": 10,
+            "payment_status": "PAID",
+        }
+        summary = {
+            "patient": {"patient_name": "Test Patient"},
+            "admission": {},
+            "diagnosis": [],
+            "prescriptions": [],
+            "risk_level": "Medium",
+            "release_status": "Approved by clinician (HITL)",
+        }
+        with tempfile.TemporaryDirectory() as temporary:
+            paths = write_reports(Path(temporary), "PTEST", report, summary)
+
+            self.assertIn("summary_json", paths)
+            self.assertTrue(Path(paths["summary_html"]).is_file())
+            self.assertTrue(Path(paths["summary_pdf"]).is_file())
+
 
 class BatchTests(unittest.TestCase):
     def test_batch_uses_configured_workers_and_keeps_requested_order(self):
@@ -431,25 +460,67 @@ class WorkflowIntegrationTests(unittest.TestCase):
             (bill_dir / "P9999_bill.json").write_text(
                 json.dumps(bill), encoding="utf-8"
             )
+
+            def invoke_workflow(
+                corrections=None,
+                human_review=None,
+            ):
+                return build_workflow().invoke({
+                    "project_root": root,
+                    "patient_id": "P9999",
+                    "rules": load_rules(root),
+                    "corrections": corrections or {},
+                    "human_review": human_review,
+                    "tool_calls": [],
+                })
+
             with patch(
                 "langgraph_workflows.clinical_auditor_workflow.fetch_ehr_record",
                 return_value=ehr,
             ):
-                result = build_workflow().invoke({
-                    "project_root": root,
-                    "patient_id": "P9999",
-                    "rules": load_rules(root),
-                    "corrections": {},
-                    "tool_calls": [],
-                })
+                result = invoke_workflow()
+                self.assertTrue(result["audit_report"]["auto_approved"])
+                self.assertEqual(
+                    result["summary"]["patient_friendly_diagnosis"],
+                    ["Type 2 Diabetes Mellitus (type 2 diabetes (high blood sugar))"],
+                )
+                for output_path in result["output_paths"].values():
+                    self.assertTrue(Path(output_path).is_file())
 
-            self.assertTrue(result["audit_report"]["auto_approved"])
-            self.assertEqual(
-                result["summary"]["patient_friendly_diagnosis"],
-                ["Type 2 Diabetes Mellitus (type 2 diabetes (high blood sugar))"],
-            )
-            for output_path in result["output_paths"].values():
-                self.assertTrue(Path(output_path).is_file())
+                medium_approved = invoke_workflow(
+                    corrections={"discharge_diagnosis": ["Hypertension"]},
+                    human_review={
+                        "decision": "approve",
+                        "reviewer": "Dr. Test",
+                        "notes": "Reviewed medium-risk diagnosis mismatch.",
+                    },
+                )
+                self.assertEqual(medium_approved["audit_report"]["risk_level"], "Medium")
+                self.assertTrue(
+                    medium_approved["audit_report"]["human_approval_eligible"]
+                )
+                self.assertTrue(medium_approved["audit_report"]["human_approved"])
+                self.assertFalse(medium_approved["audit_report"]["auto_approved"])
+                self.assertIn("summary_json", medium_approved["output_paths"])
+
+                guarded_approval = invoke_workflow(
+                    corrections={
+                        "medications": [{
+                            **discharge["medications"][0],
+                            "strength": "250 mg",
+                        }]
+                    },
+                    human_review={
+                        "decision": "approve",
+                        "reviewer": "Dr. Test",
+                        "notes": "Attempt to approve with an unresolved guardrail.",
+                    },
+                )
+                self.assertFalse(
+                    guarded_approval["audit_report"]["human_approval_eligible"]
+                )
+                self.assertFalse(guarded_approval["audit_report"]["human_approved"])
+                self.assertNotIn("summary_json", guarded_approval["output_paths"])
 
 
 class RagTests(unittest.TestCase):

@@ -344,234 +344,390 @@ def _build_corrections(
     }
 
 
-def _save_feedback(
-    patient: str,
-    corrections: dict[str, Any],
-    approved_risk_label: str,
-    notes: str,
-    old_report: dict[str, Any],
-    updated: dict[str, Any],
-) -> None:
-    old_gaps = set(old_report.get("missing_clinical_information", []))
-    new_gaps = set(updated["audit_report"].get("missing_clinical_information", []))
-    entry = {
-        "patient_id": patient,
-        "created_at": datetime.now(timezone.utc).isoformat(),
-        "corrected_fields": corrections,
-        "approved_risk_label": approved_risk_label,
-        "notes": notes,
-        "resolved_gaps": sorted(old_gaps - new_gaps),
-        "unresolved_gaps": sorted(new_gaps),
-    }
-    FEEDBACK_PATH.parent.mkdir(parents=True, exist_ok=True)
-    records = (
-        json.loads(FEEDBACK_PATH.read_text(encoding="utf-8"))
-        if FEEDBACK_PATH.exists()
-        else []
-    )
-    if not isinstance(records, list):
-        raise ValueError("Saved feedback file must contain a JSON array.")
+def _load_feedback_records() -> list[dict[str, Any]]:
+    if not FEEDBACK_PATH.exists():
+        return []
+    records = json.loads(FEEDBACK_PATH.read_text(encoding="utf-8"))
+    if not isinstance(records, list) or any(
+        not isinstance(record, dict) for record in records
+    ):
+        raise ValueError("Saved feedback file must contain a JSON array of objects.")
+    return records
+
+
+def _append_feedback(entry: dict[str, Any]) -> None:
+    records = _load_feedback_records()
     records.append(entry)
+    FEEDBACK_PATH.parent.mkdir(parents=True, exist_ok=True)
     FEEDBACK_PATH.write_text(
         json.dumps(records, indent=2, ensure_ascii=False), encoding="utf-8"
     )
 
 
-if not current_result:
-    st.markdown(
-        """
-        <div class="quiet-card">
-          <strong>Ready for review</strong><br>
-          Choose a patient record, then run validation to compare the discharge
-          documentation with the simulated EHR and configured clinical pathways.
-        </div>
-        """,
-        unsafe_allow_html=True,
-    )
-    st.markdown(
-        '<div class="app-footer">Demo environment only · Clinical decisions require clinician review.</div>',
-        unsafe_allow_html=True,
-    )
-    st.stop()
-
-report = current_result["audit_report"]
-summary = current_result["summary"]
-output_paths = current_result.get("output_paths", {})
+has_result = isinstance(current_result, dict)
+report = current_result.get("audit_report", {}) if has_result else {}
+summary = current_result.get("summary", {}) if has_result else {}
+output_paths = current_result.get("output_paths", {}) if has_result else {}
 risk_level = str(report.get("risk_level", "Medium"))
 risk_color, risk_background = RISK_STYLES.get(
     risk_level.casefold(), RISK_STYLES["medium"]
 )
 discrepancies = report.get("discrepancies", [])
 
-st.markdown(
-    f"""
-    <div class="decision-banner" style="--decision-color:{risk_color};
-         --decision-bg:{risk_background}; --decision-border:{risk_color}55;">
-      <strong>{html.escape(risk_level.upper())} RISK</strong>
-      &nbsp;·&nbsp; {html.escape(str(report.get('recommendation', 'Review required')))}
-      <br><span>{html.escape(str(report.get('release_status', 'Review required')))}</span>
-    </div>
-    """,
-    unsafe_allow_html=True,
-)
+if has_result:
+    st.markdown(
+        f"""
+        <div class="decision-banner" style="--decision-color:{risk_color};
+             --decision-bg:{risk_background}; --decision-border:{risk_color}55;">
+          <strong>{html.escape(risk_level.upper())} RISK</strong>
+          &nbsp;·&nbsp; {html.escape(str(report.get('recommendation', 'Review required')))}
+          <br><span>{html.escape(str(report.get('release_status', 'Review required')))}</span>
+        </div>
+        """,
+        unsafe_allow_html=True,
+    )
+    metric_cols = st.columns(4)
+    metric_cols[0].metric("Risk score", report.get("risk_score", "—"))
+    metric_cols[1].metric("Open findings", len(discrepancies))
+    metric_cols[2].metric(
+        "Translation confidence",
+        f"{float(report.get('translation_confidence', 0)):.0%}",
+    )
+    release_label = (
+        "HITL approved"
+        if report.get("human_approved")
+        else "Auto-approved"
+        if report.get("auto_approved")
+        else "HITL review"
+    )
+    metric_cols[3].metric("Release decision", release_label)
 
-metric_cols = st.columns(4)
-metric_cols[0].metric("Risk score", report.get("risk_score", "—"))
-metric_cols[1].metric("Open findings", len(discrepancies))
-metric_cols[2].metric(
-    "Translation confidence",
-    f"{float(report.get('translation_confidence', 0)):.0%}",
-)
-metric_cols[3].metric(
-    "Release decision",
-    "Approved" if report.get("auto_approved") else "HITL review",
-)
+for notice_key in ("review_notice", "feedback_notice"):
+    if notice_key in st.session_state:
+        st.success(st.session_state[notice_key])
+        del st.session_state[notice_key]
 
 tabs = st.tabs(
-    ["Overview", "Clinical review", "Audit trail", "Patient summary", "Record Q&A"]
+    [
+        "Overview",
+        "HITL review",
+        "Feedback",
+        "Audit trail",
+        "Patient summary",
+        "Clinical Q&A",
+    ]
 )
 
 with tabs[0]:
-    patient = summary.get("patient", {})
-    admission = summary.get("admission", {})
-    st.subheader(str(patient.get("patient_name") or "Patient record"))
-    st.caption(f"Patient ID: {patient_id}")
-    details_col, admission_col = st.columns(2)
-    with details_col:
-        st.markdown("#### Patient")
-        st.write(
-            f"**Age:** {patient.get('age') or 'Not recorded'}  \n"
-            f"**Gender:** {patient.get('gender') or 'Not recorded'}  \n"
-            f"**Address:** {patient.get('address') or 'Not recorded'}"
+    if not has_result:
+        st.markdown(
+            """
+            <div class="quiet-card">
+              <strong>Ready for review</strong><br>
+              Select a patient and run validation to compare the discharge
+              documentation with the simulated EHR and clinical pathways.
+              HITL review, Feedback, Audit, Summary, and Clinical Q&A each have
+              their own section.
+            </div>
+            """,
+            unsafe_allow_html=True,
         )
-    with admission_col:
-        st.markdown("#### Admission")
-        st.write(
-            f"**Dates:** {admission.get('admission_date') or '—'} to "
-            f"{admission.get('discharge_date') or '—'}  \n"
-            f"**Ward / bed:** {admission.get('ward') or '—'} / "
-            f"{admission.get('bed_no') or '—'}  \n"
-            f"**Service line:** {admission.get('service_line') or '—'}"
-        )
-
-    st.markdown("#### Findings requiring attention")
-    if discrepancies:
-        for item in discrepancies:
-            finding_type = html.escape(str(item.get("type", "Finding")).replace("_", " ").title())
-            description = html.escape(
-                json.dumps(item, ensure_ascii=False, default=str)
-            )
-            st.markdown(
-                f"""
-                <div class="finding-card">
-                  <strong>{finding_type}</strong>
-                  <div class="finding-meta">Weight: {html.escape(str(item.get('weight', 0)))}</div>
-                  <div>{description}</div>
-                </div>
-                """,
-                unsafe_allow_html=True,
-            )
     else:
-        st.success("No discrepancies were identified by the configured checks.")
+        patient = summary.get("patient", {})
+        admission = summary.get("admission", {})
+        st.subheader(str(patient.get("patient_name") or "Patient record"))
+        st.caption(f"Patient ID: {patient_id}")
+        details_col, admission_col = st.columns(2)
+        with details_col:
+            st.markdown("#### Patient")
+            st.write(
+                f"**Age:** {patient.get('age') or 'Not recorded'}  \n"
+                f"**Gender:** {patient.get('gender') or 'Not recorded'}  \n"
+                f"**Address:** {patient.get('address') or 'Not recorded'}"
+            )
+        with admission_col:
+            st.markdown("#### Admission")
+            st.write(
+                f"**Dates:** {admission.get('admission_date') or '—'} to "
+                f"{admission.get('discharge_date') or '—'}  \n"
+                f"**Ward / bed:** {admission.get('ward') or '—'} / "
+                f"{admission.get('bed_no') or '—'}  \n"
+                f"**Service line:** {admission.get('service_line') or '—'}"
+            )
 
-    if report.get("translation_error"):
-        st.warning(f"Translation needs review: {report['translation_error']}")
+        st.markdown("#### Findings requiring attention")
+        if discrepancies:
+            for item in discrepancies:
+                finding_type = html.escape(
+                    str(item.get("type", "Finding")).replace("_", " ").title()
+                )
+                description = html.escape(
+                    json.dumps(item, ensure_ascii=False, default=str)
+                )
+                st.markdown(
+                    f"""
+                    <div class="finding-card">
+                      <strong>{finding_type}</strong>
+                      <div class="finding-meta">Weight: {html.escape(str(item.get('weight', 0)))}</div>
+                      <div>{description}</div>
+                    </div>
+                    """,
+                    unsafe_allow_html=True,
+                )
+        else:
+            st.success("No discrepancies were identified by the configured checks.")
 
-    with st.expander("View extracted discharge structure"):
-        st.json(current_result.get("discharge", {}))
+        if report.get("translation_error"):
+            st.warning(f"Translation needs review: {report['translation_error']}")
 
-    if FEEDBACK_PATH.exists():
-        try:
-            feedback_records = json.loads(FEEDBACK_PATH.read_text(encoding="utf-8"))
-            if not isinstance(feedback_records, list):
-                raise ValueError("Saved feedback file must contain a JSON array.")
-            patient_feedback = [
-                item for item in feedback_records if item.get("patient_id") == patient_id
-            ]
-            if patient_feedback:
-                latest = patient_feedback[-1]
-                st.markdown("#### Latest clinician feedback")
-                st.write("**Resolved gaps:**", latest.get("resolved_gaps", []))
-                st.write("**Unresolved gaps:**", latest.get("unresolved_gaps", []))
-        except (json.JSONDecodeError, OSError, ValueError) as error:
-            st.error(f"Saved feedback could not be loaded: {error}")
+        with st.expander("View extracted discharge structure"):
+            st.json(current_result.get("discharge", {}))
 
 with tabs[1]:
-    st.subheader("Clinician review")
+    st.subheader("Human-in-the-loop review")
     st.caption(
-        "Corrections are revalidated against the mock EHR; saving feedback does not override release guardrails."
+        "Reviewer decisions and rationale are audited. Manual release is limited to eligible "
+        "Medium-risk cases; hard guardrails and required release checks cannot be bypassed."
     )
-    current_diagnosis = "; ".join(map(str, summary.get("diagnosis", [])))
-    with st.form(key=f"review-form-{patient_id}"):
-        diagnosis_text = st.text_area(
-            "Discharge diagnosis (separate multiple entries with semicolons)",
-            value=current_diagnosis,
-            height=90,
-        )
-        followup_text = st.text_area(
-            "Follow-up appointment",
-            value=str(summary.get("follow_up_appointment") or ""),
-            height=90,
-        )
-        medication_text = st.text_area(
-            "Prescription corrections (JSON array)",
-            value=json.dumps(
-                summary.get("prescriptions", []), indent=2, ensure_ascii=False
-            ),
-            height=230,
-        )
-        risk_labels = ["Low", "Medium", "High"]
-        risk_label_index = (
-            risk_labels.index(risk_level) if risk_level in risk_labels else 0
-        )
-        risk_label = st.selectbox(
-            "Clinician-assessed risk label",
-            risk_labels,
-            index=risk_label_index,
-        )
-        review_notes = st.text_area("Review notes", height=100)
-        save_feedback_clicked = st.form_submit_button(
-            "Save feedback and revalidate"
-        )
-        rerun_clicked = st.form_submit_button(
-            "Apply corrections and revalidate", type="primary"
-        )
+    if not has_result:
+        st.info("Run validation for this patient before submitting an HITL review.")
+    else:
+        if report.get("auto_approved"):
+            st.info(
+                "Automated release criteria are met. You may still request corrections or escalate."
+            )
+        elif report.get("human_approved"):
+            st.success("This Medium-risk case was approved by a clinician through HITL review.")
+        elif report.get("human_approval_eligible"):
+            st.info("This Medium-risk case is eligible for clinician approval.")
+        else:
+            st.warning("This case is not currently eligible for HITL release.")
+            for blocker in report.get("human_approval_blockers", []):
+                st.write(f"- {blocker}")
 
-    if save_feedback_clicked or rerun_clicked:
+        previous_review = report.get("human_review")
+        if previous_review:
+            st.markdown("#### Latest recorded review")
+            st.write(
+                f"**Reviewer:** {previous_review.get('reviewer', '—')}  \n"
+                f"**Decision:** {previous_review.get('decision', '—')}  \n"
+                f"**Status:** {previous_review.get('status', '—')}"
+            )
+
+        decision_options = ["Request corrections", "Escalate"]
+        if report.get("human_approval_eligible"):
+            decision_options.insert(0, "Approve for release")
+        with st.form(key=f"hitl-review-form-{patient_id}"):
+            reviewer = st.text_input(
+                "Reviewer name or staff ID",
+                key=f"hitl-reviewer-{patient_id}",
+            )
+            review_notes = st.text_area(
+                "Review rationale (required for audit)",
+                height=100,
+                key=f"hitl-notes-{patient_id}",
+            )
+            st.markdown("#### Corrections to validate")
+            diagnosis_text = st.text_area(
+                "Discharge diagnosis (separate multiple entries with semicolons)",
+                value="; ".join(map(str, summary.get("diagnosis", []))),
+                height=80,
+                key=f"hitl-diagnosis-{patient_id}",
+            )
+            followup_text = st.text_area(
+                "Follow-up appointment",
+                value=str(summary.get("follow_up_appointment") or ""),
+                height=80,
+                key=f"hitl-followup-{patient_id}",
+            )
+            medication_text = st.text_area(
+                "Prescription corrections (JSON array)",
+                value=json.dumps(
+                    summary.get("prescriptions", []), indent=2, ensure_ascii=False
+                ),
+                height=220,
+                key=f"hitl-medications-{patient_id}",
+            )
+            decision_label = st.selectbox(
+                "Review disposition",
+                decision_options,
+                key=f"hitl-decision-{patient_id}",
+            )
+            submit_review = st.form_submit_button(
+                "Submit HITL review", type="primary"
+            )
+
+    if has_result and submit_review:
         try:
+            if not reviewer.strip():
+                raise ValueError("Enter a reviewer name or staff ID.")
+            if not review_notes.strip():
+                raise ValueError("Enter a review rationale for the audit trail.")
             corrections = _build_corrections(
                 diagnosis_text, followup_text, medication_text
             )
-            action_label = (
-                "Saving clinician feedback"
-                if save_feedback_clicked
-                else "Applying corrections"
-            )
-            with st.spinner(f"{action_label} for {patient_id}..."):
-                updated = process_patient(ROOT, patient_id, corrections=corrections)
-            if save_feedback_clicked:
-                _save_feedback(
+            decision_codes = {
+                "Approve for release": "approve",
+                "Request corrections": "request_changes",
+                "Escalate": "escalate",
+            }
+            human_review = {
+                "decision": decision_codes[decision_label],
+                "reviewer": reviewer.strip(),
+                "notes": review_notes.strip(),
+            }
+            with st.spinner(f"Validating HITL review for {patient_id}..."):
+                updated = process_patient(
+                    ROOT,
                     patient_id,
-                    corrections,
-                    risk_label,
-                    review_notes,
-                    report,
-                    updated,
+                    corrections=corrections,
+                    human_review=human_review,
                 )
+            updated_report = updated["audit_report"]
             st.session_state["workflow_result"] = updated
             st.session_state["workflow_patient"] = patient_id
-            st.success(
-                "Review saved and checks rerun."
-                if save_feedback_clicked
-                else "Corrections applied and checks rerun."
+            old_gaps = set(report.get("missing_clinical_information", []))
+            new_gaps = set(updated_report.get("missing_clinical_information", []))
+            _append_feedback({
+                "record_type": "hitl_review",
+                "patient_id": patient_id,
+                "created_at": datetime.now(timezone.utc).isoformat(),
+                "trace_id": updated_report.get("trace_id"),
+                "reviewer": human_review["reviewer"],
+                "decision": human_review["decision"],
+                "decision_label": decision_label,
+                "notes": human_review["notes"],
+                "risk_level": updated_report.get("risk_level"),
+                "release_status": updated_report.get("release_status"),
+                "human_approved": updated_report.get("human_approved", False),
+                "approval_blockers": updated_report.get(
+                    "human_approval_blockers", []
+                ),
+                "corrected_fields": corrections,
+                "resolved_gaps": sorted(old_gaps - new_gaps),
+                "unresolved_gaps": sorted(new_gaps),
+            })
+            st.session_state["review_notice"] = (
+                f"HITL decision recorded: {updated_report['release_status']}."
             )
             st.rerun()
-        except (json.JSONDecodeError, ValueError) as error:
-            st.error(f"Review input is invalid: {error}")
+        except (json.JSONDecodeError, OSError, ValueError) as error:
+            st.error(f"HITL review could not be saved: {error}")
         except Exception as error:
-            st.error(f"Review could not be completed: {error}")
+            st.error(f"HITL review could not be completed: {error}")
 
 with tabs[2]:
+    st.subheader("Feedback")
+    st.caption(
+        "Share product and validation feedback separately from the clinical release decision."
+    )
+    with st.form(key=f"product-feedback-form-{patient_id}"):
+        feedback_category = st.selectbox(
+            "Feedback category",
+            [
+                "Workflow usability",
+                "Potential false positive",
+                "Missed validation rule",
+                "Other",
+            ],
+            key=f"feedback-category-{patient_id}",
+        )
+        rating = st.selectbox(
+            "Rating",
+            [5, 4, 3, 2, 1],
+            format_func=lambda value: {
+                5: "5 — Excellent",
+                4: "4 — Good",
+                3: "3 — Fair",
+                2: "2 — Poor",
+                1: "1 — Very poor",
+            }[value],
+            key=f"feedback-rating-{patient_id}",
+        )
+        feedback_comments = st.text_area(
+            "Comments or suggested improvements",
+            height=120,
+            key=f"feedback-comments-{patient_id}",
+        )
+        submit_feedback = st.form_submit_button(
+            "Submit feedback", type="primary"
+        )
+    if submit_feedback:
+        try:
+            _append_feedback({
+                "record_type": "product_feedback",
+                "patient_id": patient_id,
+                "created_at": datetime.now(timezone.utc).isoformat(),
+                "trace_id": report.get("trace_id") if has_result else None,
+                "category": feedback_category,
+                "rating": rating,
+                "comments": feedback_comments.strip(),
+            })
+            st.session_state["feedback_notice"] = "Feedback submitted."
+            st.rerun()
+        except (json.JSONDecodeError, OSError, ValueError) as error:
+            st.error(f"Feedback could not be saved: {error}")
+
+    try:
+        feedback_records = _load_feedback_records()
+        patient_records = [
+            record
+            for record in feedback_records
+            if record.get("patient_id") == patient_id
+        ]
+        product_entries = [
+            record
+            for record in patient_records
+            if record.get("record_type") == "product_feedback"
+        ]
+        review_entries = [
+            record
+            for record in patient_records
+            if record.get("record_type") == "hitl_review"
+            or not record.get("record_type")
+        ]
+        st.markdown("#### Previous feedback")
+        if product_entries:
+            st.dataframe(
+                [
+                    {
+                        "Date": record.get("created_at"),
+                        "Category": record.get("category", "Legacy feedback"),
+                        "Rating": record.get("rating", "—"),
+                        "Comments": record.get("comments", ""),
+                    }
+                    for record in reversed(product_entries[-10:])
+                ],
+                hide_index=True,
+                use_container_width=True,
+            )
+        else:
+            st.caption("No product feedback has been submitted for this patient.")
+
+        st.markdown("#### HITL decision history")
+        if review_entries:
+            for record in reversed(review_entries[-10:]):
+                title = (
+                    f"{record.get('created_at', 'Review')} · "
+                    f"{record.get('decision_label', record.get('decision', 'Legacy review'))} · "
+                    f"{record.get('release_status', 'Recorded')}"
+                )
+                with st.expander(title):
+                    st.write(
+                        f"**Reviewer:** {record.get('reviewer', 'Not recorded')}  \n"
+                        f"**Notes:** {record.get('notes', record.get('review_notes', '—'))}  \n"
+                        f"**Risk label:** {record.get('risk_label', record.get('risk_level', '—'))}"
+                    )
+                    if record.get("resolved_gaps") or record.get("unresolved_gaps"):
+                        st.write("**Resolved gaps:**", record.get("resolved_gaps", []))
+                        st.write("**Unresolved gaps:**", record.get("unresolved_gaps", []))
+                    st.json(record.get("corrected_fields", {}))
+        else:
+            st.caption("No HITL review decisions have been recorded for this patient.")
+    except (json.JSONDecodeError, OSError, ValueError) as error:
+        st.error(f"Feedback history could not be loaded: {error}")
+
+with tabs[3]:
     st.subheader("Audit evidence")
     st.write(
         f"**Trace ID:** `{report.get('trace_id', '—')}`  \n"
@@ -585,9 +741,11 @@ with tabs[2]:
     with st.expander("Workflow tool trace"):
         st.json(report.get("audit_trail", []))
 
-with tabs[3]:
+with tabs[4]:
     st.subheader("Patient-friendly discharge summary")
-    if report.get("auto_approved") and output_paths.get("summary_html"):
+    if (
+        report.get("auto_approved") or report.get("human_approved")
+    ) and output_paths.get("summary_html"):
         summary_path = Path(output_paths["summary_html"])
         if summary_path.is_file():
             st.components.v1.html(
@@ -604,7 +762,7 @@ with tabs[3]:
         )
         st.caption("Audit reports remain available in the Audit trail tab.")
 
-with tabs[4]:
+with tabs[5]:
     st.subheader("Clinical records Q&A")
     st.caption(
         "Answers use this patient's indexed records, cite source files, and may decline when evidence is insufficient."

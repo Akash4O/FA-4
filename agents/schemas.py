@@ -86,6 +86,10 @@ class AuditReport(BaseModel):
     recommendation: str
     release_status: str
     auto_approved: bool
+    human_approved: bool = False
+    human_approval_eligible: bool = False
+    human_approval_blockers: list[str] = Field(default_factory=list)
+    human_review: dict[str, Any] | None = None
     missing_clinical_information: list[str] = Field(default_factory=list)
     discrepancies: list[AuditFinding] = Field(default_factory=list)
     translation_confidence: float
